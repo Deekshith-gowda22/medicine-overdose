@@ -1,0 +1,2501 @@
+ingredient,brand_examples,weight_kg,daily_dose_mg,ref_daily_max_mg,duplicate_count,organ_impairment,sedative_overlap,risk_level
+ibuprofen,Brufen / Combiflam,41.6,5039.0,2400,2,0,0,HIGH
+metformin,Glycomet / Glucophage,67.4,683.1,2550,1,0,0,LOW
+tramadol,Ultracet / Tramazac,67.3,207.8,400,2,0,1,MEDIUM
+cetirizine,Cetzine / Okacet,46.6,10.0,10,2,0,0,MEDIUM
+diphenhydramine,Benadryl,45.1,331.6,300,1,0,1,HIGH
+aceclofenac,Zerodol / Hifenac,90.2,238.7,200,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,50.6,20.6,10,2,0,1,HIGH
+aceclofenac,Zerodol / Hifenac,50.6,397.9,200,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,54.9,1077.0,4000,3,0,0,LOW
+cetirizine,Cetzine / Okacet,53.8,5.5,10,1,0,0,LOW
+aspirin,Ecosprin / Disprin,88.6,2028.2,4000,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,96.0,8143.0,4000,1,0,0,HIGH
+alprazolam,Alprax / Restyl,74.4,5.1,4,1,1,0,HIGH
+cetirizine,Cetzine / Okacet,47.3,23.5,10,1,0,1,HIGH
+ibuprofen,Brufen / Combiflam,96.6,1029.8,2400,1,0,0,LOW
+tramadol,Ultracet / Tramazac,99.7,420.2,400,2,1,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,55.7,2361.7,4000,3,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,48.3,234.3,150,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,89.1,685.9,400,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,56.1,4539.5,2400,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,54.9,3173.0,4000,1,0,0,LOW
+tramadol,Ultracet / Tramazac,48.6,433.1,400,2,0,1,HIGH
+diphenhydramine,Benadryl,63.0,396.5,300,3,0,0,HIGH
+cetirizine,Cetzine / Okacet,92.0,3.2,10,1,0,1,LOW
+ibuprofen,Brufen / Combiflam,68.8,3162.4,2400,2,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,50.8,108.3,200,1,0,0,LOW
+diphenhydramine,Benadryl,57.2,522.7,300,3,0,0,HIGH
+diclofenac,Voveran / Dynapar,52.3,57.1,150,2,0,0,LOW
+metformin,Glycomet / Glucophage,71.0,3378.3,2550,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,44.4,5950.2,2550,1,0,0,HIGH
+metformin,Glycomet / Glucophage,45.3,2755.1,2550,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,57.3,65.7,200,1,0,0,LOW
+metformin,Glycomet / Glucophage,104.7,2405.0,2550,2,1,0,HIGH
+cetirizine,Cetzine / Okacet,58.5,16.0,10,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,101.0,3316.9,2400,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,86.6,221.5,200,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,46.0,2016.6,4000,2,0,0,LOW
+alprazolam,Alprax / Restyl,75.9,5.4,4,3,0,0,HIGH
+metformin,Glycomet / Glucophage,75.9,1295.1,2550,2,0,0,LOW
+aceclofenac,Zerodol / Hifenac,83.4,451.4,200,2,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,96.2,167.1,200,1,1,0,MEDIUM
+diphenhydramine,Benadryl,92.1,469.2,300,1,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,53.0,160.2,200,1,0,0,LOW
+diphenhydramine,Benadryl,61.3,473.5,300,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,101.1,12.4,10,1,0,1,HIGH
+cetirizine,Cetzine / Okacet,68.4,8.4,10,1,0,1,MEDIUM
+tramadol,Ultracet / Tramazac,84.6,459.0,400,1,0,1,HIGH
+cetirizine,Cetzine / Okacet,83.1,18.4,10,1,0,1,HIGH
+diclofenac,Voveran / Dynapar,52.5,97.3,150,2,0,0,LOW
+tramadol,Ultracet / Tramazac,94.2,862.3,400,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,73.2,419.8,200,1,0,0,HIGH
+metformin,Glycomet / Glucophage,61.8,1889.7,2550,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,55.9,4765.6,4000,2,0,0,HIGH
+diphenhydramine,Benadryl,72.1,118.9,300,2,0,0,LOW
+tramadol,Ultracet / Tramazac,70.2,233.8,400,2,0,0,LOW
+metformin,Glycomet / Glucophage,60.6,5582.2,2550,1,1,0,HIGH
+alprazolam,Alprax / Restyl,98.3,2.8,4,2,0,0,MEDIUM
+alprazolam,Alprax / Restyl,80.7,3.6,4,1,1,1,HIGH
+diclofenac,Voveran / Dynapar,55.0,170.3,150,1,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,53.4,7703.4,4000,1,1,0,HIGH
+metformin,Glycomet / Glucophage,64.7,2542.8,2550,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,98.4,2464.4,2550,1,0,0,MEDIUM
+diphenhydramine,Benadryl,87.1,713.4,300,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,45.5,4792.3,4000,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,61.9,9.7,10,1,0,1,MEDIUM
+tramadol,Ultracet / Tramazac,43.4,535.3,400,1,0,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,80.4,1572.5,4000,1,0,0,LOW
+cetirizine,Cetzine / Okacet,50.9,6.1,10,3,0,1,HIGH
+aspirin,Ecosprin / Disprin,77.4,3179.3,4000,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,46.6,142.7,200,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,62.6,4018.1,4000,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,46.9,8.8,4,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,80.0,7159.8,4000,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,94.0,240.8,200,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,41.9,9.3,10,1,1,0,MEDIUM
+aspirin,Ecosprin / Disprin,76.1,3738.0,4000,1,1,0,MEDIUM
+alprazolam,Alprax / Restyl,82.0,2.2,4,1,0,0,LOW
+cetirizine,Cetzine / Okacet,70.8,10.3,10,1,0,1,MEDIUM
+aceclofenac,Zerodol / Hifenac,47.8,374.2,200,1,0,0,HIGH
+alprazolam,Alprax / Restyl,58.0,2.4,4,2,0,1,MEDIUM
+aspirin,Ecosprin / Disprin,40.9,9482.8,4000,1,1,0,HIGH
+alprazolam,Alprax / Restyl,46.7,3.9,4,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,47.4,7.7,4,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,45.5,6937.8,4000,2,0,0,HIGH
+tramadol,Ultracet / Tramazac,64.7,390.4,400,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,101.6,899.2,2400,1,0,0,LOW
+diclofenac,Voveran / Dynapar,40.2,78.0,150,1,0,0,LOW
+alprazolam,Alprax / Restyl,44.6,8.6,4,2,1,0,HIGH
+tramadol,Ultracet / Tramazac,54.6,135.8,400,1,0,0,LOW
+metformin,Glycomet / Glucophage,99.9,2659.1,2550,3,0,0,HIGH
+alprazolam,Alprax / Restyl,68.5,8.4,4,1,0,0,HIGH
+metformin,Glycomet / Glucophage,78.2,5600.9,2550,1,1,0,HIGH
+alprazolam,Alprax / Restyl,73.7,3.9,4,2,0,1,HIGH
+cetirizine,Cetzine / Okacet,66.5,9.0,10,2,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,42.4,383.4,400,2,1,1,HIGH
+tramadol,Ultracet / Tramazac,70.0,424.9,400,2,1,1,HIGH
+tramadol,Ultracet / Tramazac,48.5,169.1,400,3,0,1,MEDIUM
+diclofenac,Voveran / Dynapar,60.2,38.7,150,1,0,0,LOW
+diclofenac,Voveran / Dynapar,72.4,158.8,150,3,0,0,HIGH
+tramadol,Ultracet / Tramazac,49.4,145.7,400,2,0,0,LOW
+diphenhydramine,Benadryl,62.1,378.9,300,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,96.2,6.6,4,1,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,77.2,262.0,200,1,1,0,HIGH
+diphenhydramine,Benadryl,65.1,354.0,300,3,0,0,HIGH
+cetirizine,Cetzine / Okacet,96.5,10.3,10,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,44.9,144.5,150,2,1,0,HIGH
+tramadol,Ultracet / Tramazac,64.7,850.3,400,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,104.8,5488.9,4000,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,85.1,131.7,150,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,74.5,117.9,200,2,0,0,LOW
+aceclofenac,Zerodol / Hifenac,72.3,190.1,200,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,98.6,3.7,4,3,0,0,HIGH
+aspirin,Ecosprin / Disprin,69.7,1725.1,4000,1,0,0,LOW
+metformin,Glycomet / Glucophage,59.2,2214.8,2550,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,99.2,2788.4,4000,2,0,0,LOW
+aceclofenac,Zerodol / Hifenac,80.4,131.3,200,2,1,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,60.1,2058.0,4000,3,0,0,MEDIUM
+diphenhydramine,Benadryl,51.4,710.2,300,1,0,1,HIGH
+alprazolam,Alprax / Restyl,102.9,4.8,4,3,0,0,HIGH
+diphenhydramine,Benadryl,102.9,219.8,300,1,0,1,MEDIUM
+aspirin,Ecosprin / Disprin,78.0,2973.8,4000,1,0,0,LOW
+tramadol,Ultracet / Tramazac,61.3,445.0,400,3,0,0,HIGH
+diclofenac,Voveran / Dynapar,42.9,40.8,150,2,0,0,LOW
+alprazolam,Alprax / Restyl,64.1,7.5,4,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,94.2,3789.4,2400,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,95.6,376.1,200,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,102.9,163.9,200,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,43.3,1800.4,4000,1,1,0,LOW
+aceclofenac,Zerodol / Hifenac,78.1,428.6,200,1,1,0,HIGH
+diclofenac,Voveran / Dynapar,104.2,86.1,150,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,78.3,192.7,200,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,69.1,1.9,4,3,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,59.6,348.9,400,1,0,0,LOW
+alprazolam,Alprax / Restyl,44.8,4.4,4,2,0,0,HIGH
+diphenhydramine,Benadryl,104.7,170.5,300,2,0,0,LOW
+tramadol,Ultracet / Tramazac,86.9,414.4,400,2,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,67.7,10.1,10,1,1,1,HIGH
+ibuprofen,Brufen / Combiflam,88.4,3188.1,2400,1,0,0,MEDIUM
+diphenhydramine,Benadryl,63.0,674.9,300,1,0,1,HIGH
+ibuprofen,Brufen / Combiflam,77.6,906.3,2400,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,89.6,5336.3,2400,2,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,79.6,4521.8,4000,2,0,0,HIGH
+cetirizine,Cetzine / Okacet,62.8,3.6,10,1,0,1,LOW
+tramadol,Ultracet / Tramazac,54.0,672.7,400,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,50.1,3517.6,4000,2,0,0,MEDIUM
+alprazolam,Alprax / Restyl,66.9,1.5,4,1,0,0,LOW
+aspirin,Ecosprin / Disprin,43.0,4374.9,4000,3,1,0,HIGH
+aspirin,Ecosprin / Disprin,58.8,1288.0,4000,1,0,0,LOW
+tramadol,Ultracet / Tramazac,76.3,685.1,400,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,77.4,5.9,10,1,1,1,MEDIUM
+metformin,Glycomet / Glucophage,69.9,1692.6,2550,1,0,0,LOW
+tramadol,Ultracet / Tramazac,45.1,308.9,400,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,98.9,91.9,200,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,51.3,269.2,200,1,1,0,HIGH
+metformin,Glycomet / Glucophage,69.2,5059.8,2550,1,1,0,HIGH
+cetirizine,Cetzine / Okacet,49.8,10.3,10,1,0,1,MEDIUM
+alprazolam,Alprax / Restyl,69.4,1.1,4,2,0,0,LOW
+tramadol,Ultracet / Tramazac,102.0,918.5,400,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,102.3,332.2,150,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,56.1,2050.6,4000,1,1,0,LOW
+diphenhydramine,Benadryl,66.6,647.9,300,1,0,0,HIGH
+diphenhydramine,Benadryl,58.5,205.3,300,1,0,1,MEDIUM
+cetirizine,Cetzine / Okacet,60.2,14.1,10,3,0,1,HIGH
+cetirizine,Cetzine / Okacet,92.9,21.0,10,3,0,0,HIGH
+tramadol,Ultracet / Tramazac,63.5,372.1,400,1,1,1,HIGH
+aspirin,Ecosprin / Disprin,94.9,8848.1,4000,1,0,0,HIGH
+metformin,Glycomet / Glucophage,48.5,5629.7,2550,2,0,0,HIGH
+alprazolam,Alprax / Restyl,42.8,9.5,4,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,55.5,331.7,400,1,1,0,MEDIUM
+alprazolam,Alprax / Restyl,90.0,2.9,4,2,1,1,HIGH
+aspirin,Ecosprin / Disprin,43.4,9300.4,4000,2,1,0,HIGH
+aspirin,Ecosprin / Disprin,45.5,4140.9,4000,1,1,0,HIGH
+alprazolam,Alprax / Restyl,97.5,4.1,4,1,1,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,60.7,1237.8,4000,1,0,0,LOW
+alprazolam,Alprax / Restyl,85.2,1.3,4,3,0,1,MEDIUM
+diclofenac,Voveran / Dynapar,75.7,159.9,150,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,67.3,207.7,200,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,77.4,389.4,400,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,74.0,4512.6,2400,1,0,0,HIGH
+alprazolam,Alprax / Restyl,42.8,4.0,4,2,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,90.1,3145.3,2400,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,103.8,5.7,4,2,0,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,91.4,3932.3,4000,3,0,0,HIGH
+aspirin,Ecosprin / Disprin,42.4,2552.6,4000,2,0,0,LOW
+ibuprofen,Brufen / Combiflam,92.0,2438.4,2400,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,63.9,3.9,4,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,59.1,395.2,400,2,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,69.1,12.2,10,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,83.6,1184.9,2400,3,0,0,MEDIUM
+metformin,Glycomet / Glucophage,84.1,3899.0,2550,1,0,0,HIGH
+metformin,Glycomet / Glucophage,42.1,2640.4,2550,2,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,63.9,175.5,400,2,0,1,MEDIUM
+tramadol,Ultracet / Tramazac,47.7,601.8,400,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,48.8,706.6,2400,2,1,0,LOW
+cetirizine,Cetzine / Okacet,83.4,10.7,10,2,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,91.6,83.3,150,1,0,0,LOW
+cetirizine,Cetzine / Okacet,76.0,18.9,10,2,0,1,HIGH
+alprazolam,Alprax / Restyl,74.2,4.7,4,2,0,0,HIGH
+cetirizine,Cetzine / Okacet,48.3,7.5,10,1,1,1,HIGH
+ibuprofen,Brufen / Combiflam,73.7,1037.9,2400,1,1,0,LOW
+aspirin,Ecosprin / Disprin,95.0,1601.5,4000,2,0,0,LOW
+ibuprofen,Brufen / Combiflam,72.7,3445.9,2400,2,1,0,HIGH
+cetirizine,Cetzine / Okacet,94.8,5.9,10,3,1,1,HIGH
+aceclofenac,Zerodol / Hifenac,89.9,365.6,200,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,71.4,2931.3,4000,2,0,0,MEDIUM
+diphenhydramine,Benadryl,71.5,484.9,300,1,1,1,HIGH
+diphenhydramine,Benadryl,48.5,323.7,300,1,0,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,58.9,1922.0,4000,2,1,0,MEDIUM
+cetirizine,Cetzine / Okacet,52.3,12.5,10,1,0,1,HIGH
+alprazolam,Alprax / Restyl,102.8,4.0,4,1,1,0,HIGH
+aspirin,Ecosprin / Disprin,74.9,9064.0,4000,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,66.0,2368.7,4000,1,0,0,LOW
+tramadol,Ultracet / Tramazac,58.2,337.4,400,1,1,1,HIGH
+cetirizine,Cetzine / Okacet,89.1,3.7,10,1,0,0,LOW
+tramadol,Ultracet / Tramazac,69.7,653.6,400,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,78.6,7273.7,4000,1,1,0,HIGH
+cetirizine,Cetzine / Okacet,61.5,16.1,10,2,0,0,HIGH
+aspirin,Ecosprin / Disprin,102.9,7674.0,4000,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,80.9,571.4,400,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,41.2,183.8,200,1,0,0,LOW
+alprazolam,Alprax / Restyl,96.7,2.8,4,1,1,0,MEDIUM
+diphenhydramine,Benadryl,60.4,364.7,300,2,1,0,HIGH
+aspirin,Ecosprin / Disprin,79.7,1461.4,4000,3,1,0,MEDIUM
+aspirin,Ecosprin / Disprin,85.8,7227.9,4000,3,1,0,HIGH
+aspirin,Ecosprin / Disprin,58.7,4287.4,4000,2,1,0,HIGH
+diclofenac,Voveran / Dynapar,58.9,170.8,150,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,53.1,114.6,200,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,55.8,130.4,200,1,0,0,LOW
+alprazolam,Alprax / Restyl,46.5,2.8,4,1,1,0,MEDIUM
+alprazolam,Alprax / Restyl,82.3,2.8,4,3,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,88.0,349.8,400,2,0,0,MEDIUM
+diphenhydramine,Benadryl,91.2,345.6,300,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,100.3,4778.6,2400,1,1,0,HIGH
+tramadol,Ultracet / Tramazac,70.4,361.6,400,2,0,1,HIGH
+cetirizine,Cetzine / Okacet,91.4,14.6,10,2,1,0,HIGH
+ibuprofen,Brufen / Combiflam,66.1,737.4,2400,1,0,0,LOW
+alprazolam,Alprax / Restyl,89.0,3.3,4,1,0,1,MEDIUM
+ibuprofen,Brufen / Combiflam,70.3,5549.6,2400,2,0,0,HIGH
+aspirin,Ecosprin / Disprin,63.9,4933.5,4000,2,0,0,HIGH
+diphenhydramine,Benadryl,85.6,239.3,300,2,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,74.2,1360.6,2400,1,0,0,LOW
+tramadol,Ultracet / Tramazac,53.1,369.7,400,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,98.4,2116.1,2400,1,0,0,LOW
+alprazolam,Alprax / Restyl,83.7,1.7,4,2,0,1,MEDIUM
+cetirizine,Cetzine / Okacet,85.5,8.8,10,1,0,0,LOW
+diphenhydramine,Benadryl,64.3,310.5,300,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,48.6,362.5,400,1,0,1,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,89.2,4162.3,4000,1,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,69.9,68.6,200,1,0,0,LOW
+metformin,Glycomet / Glucophage,89.8,1989.6,2550,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,55.9,1106.2,4000,1,1,0,LOW
+aceclofenac,Zerodol / Hifenac,93.0,388.3,200,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,104.1,236.1,150,3,1,0,HIGH
+diclofenac,Voveran / Dynapar,80.7,355.3,150,2,1,0,HIGH
+cetirizine,Cetzine / Okacet,85.3,14.7,10,1,1,1,HIGH
+diclofenac,Voveran / Dynapar,92.4,354.5,150,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,53.2,2552.1,4000,1,1,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,57.5,2616.8,4000,2,0,0,LOW
+tramadol,Ultracet / Tramazac,54.1,150.1,400,1,0,0,LOW
+alprazolam,Alprax / Restyl,99.4,2.7,4,1,1,1,MEDIUM
+tramadol,Ultracet / Tramazac,82.2,400.1,400,1,1,0,HIGH
+cetirizine,Cetzine / Okacet,99.4,4.7,10,2,0,0,LOW
+metformin,Glycomet / Glucophage,77.6,2344.6,2550,1,0,0,LOW
+tramadol,Ultracet / Tramazac,82.5,878.6,400,2,0,1,HIGH
+cetirizine,Cetzine / Okacet,51.0,23.1,10,3,1,0,HIGH
+ibuprofen,Brufen / Combiflam,101.4,4152.3,2400,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,54.2,7948.0,4000,3,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,40.4,3458.5,4000,1,0,0,LOW
+tramadol,Ultracet / Tramazac,92.9,261.8,400,3,0,1,HIGH
+metformin,Glycomet / Glucophage,74.2,2458.9,2550,3,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,104.4,445.3,200,3,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,46.1,1910.2,4000,2,0,0,LOW
+diphenhydramine,Benadryl,81.9,711.1,300,3,0,0,HIGH
+metformin,Glycomet / Glucophage,70.9,5903.7,2550,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,41.0,9.2,10,3,0,0,HIGH
+metformin,Glycomet / Glucophage,94.3,4177.3,2550,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,72.6,2003.0,2400,1,1,0,MEDIUM
+metformin,Glycomet / Glucophage,65.8,2222.5,2550,1,0,0,LOW
+diphenhydramine,Benadryl,68.1,407.3,300,1,0,1,HIGH
+aspirin,Ecosprin / Disprin,50.0,4428.9,4000,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,68.9,3599.5,4000,1,0,0,LOW
+diphenhydramine,Benadryl,46.7,322.8,300,2,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,87.1,3688.1,2400,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,57.5,137.5,150,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,63.5,4380.5,2400,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,40.4,4752.9,4000,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,48.8,3135.1,2550,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,58.9,6.7,10,1,0,0,LOW
+cetirizine,Cetzine / Okacet,47.4,18.8,10,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,68.5,226.0,200,2,0,0,HIGH
+aspirin,Ecosprin / Disprin,55.7,2580.8,4000,1,0,0,LOW
+metformin,Glycomet / Glucophage,66.1,5223.8,2550,1,1,0,HIGH
+tramadol,Ultracet / Tramazac,78.6,617.2,400,1,0,1,HIGH
+diphenhydramine,Benadryl,102.8,134.7,300,1,0,0,LOW
+metformin,Glycomet / Glucophage,84.7,4559.1,2550,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,104.9,5.4,10,1,1,1,MEDIUM
+aspirin,Ecosprin / Disprin,62.3,2882.2,4000,1,0,0,LOW
+cetirizine,Cetzine / Okacet,44.4,11.4,10,2,0,1,HIGH
+aceclofenac,Zerodol / Hifenac,73.5,197.8,200,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,52.1,96.7,150,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,85.8,1493.9,4000,1,1,0,LOW
+tramadol,Ultracet / Tramazac,52.2,415.4,400,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,65.5,812.3,2550,2,0,0,LOW
+aspirin,Ecosprin / Disprin,99.7,2416.4,4000,1,0,0,LOW
+diclofenac,Voveran / Dynapar,73.2,75.1,150,1,0,0,LOW
+diclofenac,Voveran / Dynapar,76.1,137.2,150,2,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,71.5,7600.8,4000,1,0,0,HIGH
+diphenhydramine,Benadryl,86.2,154.9,300,1,0,0,LOW
+diclofenac,Voveran / Dynapar,90.7,273.7,150,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,93.5,523.0,400,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,59.4,169.9,200,1,1,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,53.6,448.3,200,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,91.0,286.5,150,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,103.6,23.5,10,3,0,1,HIGH
+diphenhydramine,Benadryl,99.7,253.6,300,1,0,0,LOW
+diphenhydramine,Benadryl,71.8,289.4,300,1,1,0,MEDIUM
+diphenhydramine,Benadryl,73.5,367.6,300,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,87.5,1260.2,2400,2,0,0,LOW
+diphenhydramine,Benadryl,93.6,475.0,300,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,98.1,8.8,10,1,1,1,HIGH
+alprazolam,Alprax / Restyl,40.0,3.3,4,2,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,46.1,8070.2,4000,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,87.2,2812.6,4000,1,0,0,LOW
+diclofenac,Voveran / Dynapar,78.6,155.0,150,2,1,0,HIGH
+diphenhydramine,Benadryl,85.1,161.0,300,1,0,1,LOW
+diphenhydramine,Benadryl,90.3,210.6,300,1,0,0,LOW
+diclofenac,Voveran / Dynapar,68.6,165.7,150,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,45.6,230.7,200,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,56.1,291.8,150,2,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,95.1,7400.9,4000,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,90.9,2905.1,4000,1,0,0,LOW
+tramadol,Ultracet / Tramazac,97.8,400.3,400,2,0,1,HIGH
+diclofenac,Voveran / Dynapar,89.6,123.4,150,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,101.7,3886.9,4000,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,74.9,136.6,400,3,0,1,MEDIUM
+metformin,Glycomet / Glucophage,81.2,3405.2,2550,1,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,43.8,355.4,200,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,47.8,170.0,150,1,1,0,HIGH
+aspirin,Ecosprin / Disprin,50.9,1304.6,4000,2,0,0,LOW
+diphenhydramine,Benadryl,57.7,86.5,300,1,0,1,LOW
+metformin,Glycomet / Glucophage,50.8,5812.6,2550,2,0,0,HIGH
+tramadol,Ultracet / Tramazac,40.2,345.9,400,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,75.9,4595.4,4000,1,1,0,HIGH
+cetirizine,Cetzine / Okacet,57.6,3.0,10,1,1,0,LOW
+diphenhydramine,Benadryl,44.5,291.0,300,1,0,1,MEDIUM
+aspirin,Ecosprin / Disprin,76.6,7155.5,4000,3,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,87.6,234.1,200,1,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,101.8,8911.5,4000,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,67.3,247.9,200,1,1,0,HIGH
+tramadol,Ultracet / Tramazac,66.8,845.0,400,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,78.5,2684.0,2400,1,0,0,MEDIUM
+diphenhydramine,Benadryl,85.5,207.4,300,3,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,50.1,4136.2,2400,1,1,0,HIGH
+alprazolam,Alprax / Restyl,60.0,5.8,4,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,94.3,179.1,200,1,0,0,LOW
+aspirin,Ecosprin / Disprin,56.9,3488.5,4000,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,70.0,1757.6,2400,1,1,0,MEDIUM
+cetirizine,Cetzine / Okacet,84.6,8.1,10,1,0,0,LOW
+alprazolam,Alprax / Restyl,92.6,1.2,4,1,0,1,LOW
+metformin,Glycomet / Glucophage,68.2,2686.4,2550,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,57.9,294.0,150,1,0,0,HIGH
+diphenhydramine,Benadryl,97.4,268.3,300,1,1,0,MEDIUM
+tramadol,Ultracet / Tramazac,91.7,667.8,400,2,0,0,HIGH
+cetirizine,Cetzine / Okacet,65.2,9.8,10,1,1,0,MEDIUM
+metformin,Glycomet / Glucophage,105.0,2292.6,2550,1,1,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,89.7,4338.1,4000,1,1,0,HIGH
+diclofenac,Voveran / Dynapar,51.4,308.3,150,1,0,0,HIGH
+metformin,Glycomet / Glucophage,76.6,2380.2,2550,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,45.9,1558.3,4000,1,0,0,LOW
+diclofenac,Voveran / Dynapar,62.1,53.5,150,1,0,0,LOW
+diclofenac,Voveran / Dynapar,90.3,179.3,150,2,0,0,HIGH
+metformin,Glycomet / Glucophage,46.6,2328.7,2550,2,1,0,HIGH
+cetirizine,Cetzine / Okacet,51.3,11.3,10,1,0,1,HIGH
+aspirin,Ecosprin / Disprin,87.7,5048.2,4000,3,0,0,HIGH
+metformin,Glycomet / Glucophage,42.1,1559.2,2550,2,0,0,LOW
+alprazolam,Alprax / Restyl,49.1,2.8,4,2,1,0,MEDIUM
+cetirizine,Cetzine / Okacet,69.0,9.6,10,2,0,1,HIGH
+alprazolam,Alprax / Restyl,87.6,4.8,4,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,82.3,1688.9,2550,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,44.8,5026.7,2400,3,1,0,HIGH
+cetirizine,Cetzine / Okacet,78.6,13.0,10,1,1,1,HIGH
+ibuprofen,Brufen / Combiflam,61.5,4540.1,2400,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,55.4,1119.1,4000,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,59.1,1553.3,2400,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,70.8,4312.5,2400,1,0,0,HIGH
+diphenhydramine,Benadryl,52.0,301.2,300,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,44.0,2856.8,2550,2,0,0,HIGH
+metformin,Glycomet / Glucophage,54.8,4732.1,2550,2,1,0,HIGH
+metformin,Glycomet / Glucophage,97.3,5837.4,2550,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,92.0,440.8,400,1,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,48.2,351.3,200,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,99.2,8.9,10,1,1,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,91.1,4255.2,4000,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,89.3,2075.2,2550,2,1,0,HIGH
+cetirizine,Cetzine / Okacet,97.1,11.2,10,1,0,1,HIGH
+metformin,Glycomet / Glucophage,84.3,5768.1,2550,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,98.3,4715.1,4000,2,1,0,HIGH
+ibuprofen,Brufen / Combiflam,103.2,2345.2,2400,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,52.2,5051.2,2400,2,1,0,HIGH
+tramadol,Ultracet / Tramazac,91.4,687.9,400,2,0,1,HIGH
+aceclofenac,Zerodol / Hifenac,94.4,461.3,200,1,0,0,HIGH
+alprazolam,Alprax / Restyl,72.8,3.6,4,1,0,0,LOW
+alprazolam,Alprax / Restyl,78.1,9.1,4,2,0,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,50.6,8948.4,4000,1,0,0,HIGH
+diphenhydramine,Benadryl,73.4,371.2,300,3,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,54.5,8290.1,4000,2,0,0,HIGH
+diphenhydramine,Benadryl,95.4,481.3,300,2,0,1,HIGH
+tramadol,Ultracet / Tramazac,105.0,760.0,400,2,0,1,HIGH
+ibuprofen,Brufen / Combiflam,61.9,3781.6,2400,2,1,0,HIGH
+aspirin,Ecosprin / Disprin,52.2,5298.9,4000,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,86.9,187.4,150,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,86.0,1512.7,2550,2,0,0,LOW
+alprazolam,Alprax / Restyl,98.9,8.9,4,2,0,1,HIGH
+diclofenac,Voveran / Dynapar,88.2,345.1,150,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,63.1,196.0,200,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,95.3,7.7,4,1,1,0,HIGH
+diphenhydramine,Benadryl,74.4,149.4,300,1,1,0,LOW
+alprazolam,Alprax / Restyl,49.3,3.7,4,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,69.4,1502.5,4000,1,1,0,LOW
+ibuprofen,Brufen / Combiflam,48.4,2465.9,2400,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,87.5,424.6,200,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,54.7,275.4,200,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,59.4,4575.4,4000,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,62.3,150.0,150,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,53.7,210.1,150,2,0,0,HIGH
+aspirin,Ecosprin / Disprin,90.1,2495.5,4000,2,0,0,LOW
+ibuprofen,Brufen / Combiflam,67.1,1147.6,2400,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,59.6,6271.1,4000,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,73.3,2328.6,2400,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,94.0,3335.5,4000,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,84.7,107.7,200,3,1,0,HIGH
+alprazolam,Alprax / Restyl,49.7,1.2,4,3,0,0,LOW
+aspirin,Ecosprin / Disprin,57.2,4708.6,4000,1,0,0,MEDIUM
+diphenhydramine,Benadryl,88.0,92.1,300,2,0,1,LOW
+alprazolam,Alprax / Restyl,102.1,4.6,4,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,94.3,2655.8,4000,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,103.8,3601.8,4000,2,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,79.7,336.5,150,3,0,0,HIGH
+alprazolam,Alprax / Restyl,47.3,3.5,4,1,1,0,MEDIUM
+metformin,Glycomet / Glucophage,87.0,5751.2,2550,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,68.1,4839.9,2400,1,1,0,HIGH
+tramadol,Ultracet / Tramazac,98.0,930.1,400,2,1,0,HIGH
+ibuprofen,Brufen / Combiflam,88.8,3785.0,2400,1,0,0,HIGH
+diphenhydramine,Benadryl,93.1,89.2,300,2,0,1,LOW
+alprazolam,Alprax / Restyl,88.4,5.2,4,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,81.4,2752.2,2550,3,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,93.1,8539.4,4000,1,0,0,HIGH
+alprazolam,Alprax / Restyl,47.4,6.6,4,3,0,0,HIGH
+ibuprofen,Brufen / Combiflam,43.0,4985.3,2400,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,52.2,161.6,200,2,0,0,MEDIUM
+diphenhydramine,Benadryl,43.0,336.6,300,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,40.3,7.0,4,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,85.0,206.7,150,2,1,0,HIGH
+tramadol,Ultracet / Tramazac,97.3,200.5,400,1,1,0,LOW
+alprazolam,Alprax / Restyl,92.3,9.1,4,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,81.1,441.4,400,3,0,0,HIGH
+diclofenac,Voveran / Dynapar,72.8,147.9,150,1,0,0,MEDIUM
+diphenhydramine,Benadryl,83.8,320.5,300,2,0,1,HIGH
+diclofenac,Voveran / Dynapar,43.4,144.6,150,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,84.9,4615.6,4000,1,1,0,HIGH
+tramadol,Ultracet / Tramazac,96.2,612.3,400,1,0,0,HIGH
+diphenhydramine,Benadryl,67.1,216.9,300,1,0,0,LOW
+alprazolam,Alprax / Restyl,93.9,8.0,4,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,59.1,71.3,200,2,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,67.9,3642.9,4000,1,0,0,LOW
+diclofenac,Voveran / Dynapar,42.6,321.3,150,2,0,0,HIGH
+alprazolam,Alprax / Restyl,91.3,8.3,4,1,0,1,HIGH
+tramadol,Ultracet / Tramazac,50.4,230.3,400,2,0,1,MEDIUM
+metformin,Glycomet / Glucophage,74.5,2162.3,2550,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,98.8,470.6,200,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,65.1,2328.7,2400,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,42.9,3.2,4,1,1,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,80.8,6012.1,4000,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,93.9,310.9,400,2,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,42.5,2.9,10,1,0,1,LOW
+diphenhydramine,Benadryl,69.3,147.8,300,1,0,0,LOW
+metformin,Glycomet / Glucophage,43.0,2548.7,2550,2,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,58.3,1934.4,2400,1,0,0,LOW
+diclofenac,Voveran / Dynapar,88.5,239.4,150,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,102.2,2.6,10,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,59.8,2909.7,2400,3,1,0,HIGH
+diclofenac,Voveran / Dynapar,50.5,57.4,150,2,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,95.3,7143.4,4000,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,46.4,2741.4,4000,2,0,0,LOW
+aspirin,Ecosprin / Disprin,80.3,7094.9,4000,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,76.8,70.3,150,1,1,0,LOW
+diphenhydramine,Benadryl,58.0,337.5,300,1,0,1,HIGH
+tramadol,Ultracet / Tramazac,47.1,254.9,400,2,0,0,LOW
+ibuprofen,Brufen / Combiflam,87.3,4752.1,2400,1,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,98.9,214.4,200,2,0,0,MEDIUM
+diphenhydramine,Benadryl,54.5,343.8,300,1,0,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,83.1,3035.2,4000,2,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,51.6,354.5,150,2,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,54.2,2170.3,4000,2,0,0,LOW
+cetirizine,Cetzine / Okacet,65.2,13.1,10,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,94.3,5832.8,4000,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,73.6,2913.2,2400,2,0,0,HIGH
+alprazolam,Alprax / Restyl,97.7,1.0,4,1,0,1,LOW
+diclofenac,Voveran / Dynapar,50.2,176.8,150,2,0,0,HIGH
+alprazolam,Alprax / Restyl,83.9,4.4,4,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,48.8,83.6,150,1,0,0,LOW
+diphenhydramine,Benadryl,79.0,624.1,300,2,1,1,HIGH
+metformin,Glycomet / Glucophage,104.5,5626.9,2550,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,80.5,138.8,150,1,0,0,LOW
+diphenhydramine,Benadryl,65.1,672.0,300,2,1,0,HIGH
+diclofenac,Voveran / Dynapar,70.9,323.0,150,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,98.6,349.4,150,2,0,0,HIGH
+cetirizine,Cetzine / Okacet,96.9,10.3,10,2,0,0,MEDIUM
+metformin,Glycomet / Glucophage,46.4,842.3,2550,1,1,0,LOW
+diphenhydramine,Benadryl,56.8,380.4,300,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,66.6,10.3,10,2,0,1,HIGH
+aspirin,Ecosprin / Disprin,104.5,7557.6,4000,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,71.4,434.1,400,2,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,69.0,184.6,200,2,1,0,HIGH
+metformin,Glycomet / Glucophage,85.3,1718.9,2550,2,1,0,MEDIUM
+alprazolam,Alprax / Restyl,100.2,2.0,4,2,0,0,LOW
+diphenhydramine,Benadryl,79.9,168.8,300,2,0,1,MEDIUM
+tramadol,Ultracet / Tramazac,58.6,108.1,400,2,0,1,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,103.4,6861.4,4000,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,41.0,754.6,400,2,1,1,HIGH
+aspirin,Ecosprin / Disprin,54.7,3311.3,4000,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,76.3,3344.1,2400,3,1,0,HIGH
+metformin,Glycomet / Glucophage,56.3,1314.9,2550,2,1,0,MEDIUM
+alprazolam,Alprax / Restyl,84.3,4.8,4,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,92.0,374.1,200,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,65.9,1678.3,2400,1,0,0,LOW
+metformin,Glycomet / Glucophage,57.5,2872.4,2550,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,96.7,308.9,200,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,99.8,4703.4,2400,3,1,0,HIGH
+cetirizine,Cetzine / Okacet,80.3,12.4,10,1,1,0,HIGH
+aspirin,Ecosprin / Disprin,65.9,3640.1,4000,1,0,0,LOW
+tramadol,Ultracet / Tramazac,62.6,306.5,400,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,83.8,3597.2,4000,1,0,0,LOW
+aspirin,Ecosprin / Disprin,70.6,2471.4,4000,1,1,0,MEDIUM
+cetirizine,Cetzine / Okacet,95.5,14.1,10,2,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,76.1,434.4,200,1,1,0,HIGH
+diclofenac,Voveran / Dynapar,67.4,296.8,150,2,1,0,HIGH
+aspirin,Ecosprin / Disprin,56.3,3060.4,4000,1,1,0,MEDIUM
+alprazolam,Alprax / Restyl,94.5,4.6,4,1,1,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,66.8,7801.4,4000,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,103.7,276.3,150,1,0,0,HIGH
+metformin,Glycomet / Glucophage,58.6,2337.1,2550,1,0,0,LOW
+diphenhydramine,Benadryl,95.2,277.0,300,2,0,0,MEDIUM
+diphenhydramine,Benadryl,57.6,502.2,300,1,0,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,48.1,8432.1,4000,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,46.2,2506.9,2400,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,57.1,2676.9,2400,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,80.7,5.2,4,1,1,0,HIGH
+alprazolam,Alprax / Restyl,103.4,7.1,4,1,0,0,HIGH
+metformin,Glycomet / Glucophage,68.3,2723.8,2550,1,1,0,HIGH
+alprazolam,Alprax / Restyl,60.0,5.1,4,2,1,1,HIGH
+alprazolam,Alprax / Restyl,74.8,4.2,4,1,0,1,HIGH
+aceclofenac,Zerodol / Hifenac,91.8,186.7,200,1,0,0,LOW
+diphenhydramine,Benadryl,93.8,591.9,300,2,1,0,HIGH
+aspirin,Ecosprin / Disprin,58.5,2783.0,4000,1,0,0,LOW
+alprazolam,Alprax / Restyl,80.2,1.7,4,1,1,1,MEDIUM
+ibuprofen,Brufen / Combiflam,58.3,780.1,2400,1,0,0,LOW
+cetirizine,Cetzine / Okacet,67.3,16.8,10,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,43.6,107.3,150,2,0,0,MEDIUM
+diphenhydramine,Benadryl,93.8,347.9,300,1,1,1,HIGH
+ibuprofen,Brufen / Combiflam,73.9,2506.6,2400,3,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,88.4,3630.5,4000,1,1,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,103.3,205.9,200,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,40.6,360.4,200,1,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,50.3,464.2,200,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,85.6,228.8,150,2,1,0,HIGH
+alprazolam,Alprax / Restyl,87.7,4.0,4,2,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,75.3,4324.1,4000,2,0,0,MEDIUM
+metformin,Glycomet / Glucophage,99.4,2261.5,2550,2,0,0,MEDIUM
+alprazolam,Alprax / Restyl,40.0,2.5,4,2,0,0,LOW
+cetirizine,Cetzine / Okacet,86.9,17.0,10,2,1,1,HIGH
+aspirin,Ecosprin / Disprin,61.0,2538.2,4000,1,1,0,MEDIUM
+diclofenac,Voveran / Dynapar,96.8,205.9,150,2,0,0,HIGH
+alprazolam,Alprax / Restyl,74.2,6.7,4,2,0,0,HIGH
+alprazolam,Alprax / Restyl,100.3,4.2,4,1,1,0,HIGH
+cetirizine,Cetzine / Okacet,91.6,18.6,10,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,46.3,590.4,400,2,0,0,HIGH
+tramadol,Ultracet / Tramazac,88.7,360.5,400,2,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,50.8,859.8,2400,1,0,0,LOW
+cetirizine,Cetzine / Okacet,98.7,12.5,10,2,0,0,HIGH
+metformin,Glycomet / Glucophage,55.6,4812.5,2550,1,1,0,HIGH
+alprazolam,Alprax / Restyl,102.4,1.0,4,1,1,1,LOW
+aspirin,Ecosprin / Disprin,104.0,8558.1,4000,2,1,0,HIGH
+tramadol,Ultracet / Tramazac,76.2,368.1,400,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,55.1,147.3,200,2,0,0,MEDIUM
+alprazolam,Alprax / Restyl,51.2,3.0,4,1,0,0,LOW
+metformin,Glycomet / Glucophage,64.8,3109.8,2550,1,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,88.6,396.5,200,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,60.8,2355.8,4000,1,0,0,LOW
+diphenhydramine,Benadryl,103.1,325.3,300,1,0,1,HIGH
+ibuprofen,Brufen / Combiflam,70.9,2577.1,2400,1,1,0,HIGH
+diclofenac,Voveran / Dynapar,89.5,256.6,150,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,56.0,651.5,400,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,52.4,4.6,10,3,0,0,MEDIUM
+alprazolam,Alprax / Restyl,80.5,6.1,4,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,88.1,2645.3,2400,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,59.8,1278.5,2400,1,0,0,LOW
+aspirin,Ecosprin / Disprin,75.7,8209.5,4000,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,42.8,863.9,400,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,65.3,990.7,2400,1,1,0,LOW
+diphenhydramine,Benadryl,55.0,372.3,300,1,0,1,HIGH
+aceclofenac,Zerodol / Hifenac,72.5,105.0,200,3,0,0,MEDIUM
+alprazolam,Alprax / Restyl,65.6,6.6,4,1,1,0,HIGH
+aspirin,Ecosprin / Disprin,92.8,2501.9,4000,3,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,49.9,223.2,200,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,67.1,323.2,200,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,82.4,119.7,200,1,0,0,LOW
+tramadol,Ultracet / Tramazac,99.1,855.1,400,3,1,1,HIGH
+tramadol,Ultracet / Tramazac,74.6,272.7,400,2,1,0,MEDIUM
+diphenhydramine,Benadryl,102.5,659.0,300,3,0,0,HIGH
+ibuprofen,Brufen / Combiflam,48.6,4712.0,2400,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,55.0,53.1,200,1,0,0,LOW
+cetirizine,Cetzine / Okacet,52.0,4.8,10,1,1,1,MEDIUM
+aspirin,Ecosprin / Disprin,101.8,1534.1,4000,1,1,0,LOW
+alprazolam,Alprax / Restyl,96.4,2.2,4,1,1,0,LOW
+diphenhydramine,Benadryl,86.8,573.6,300,1,1,0,HIGH
+tramadol,Ultracet / Tramazac,47.1,209.7,400,1,0,0,LOW
+tramadol,Ultracet / Tramazac,65.2,494.2,400,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,50.8,1.7,4,1,0,1,LOW
+tramadol,Ultracet / Tramazac,47.4,286.9,400,1,0,1,MEDIUM
+alprazolam,Alprax / Restyl,78.4,3.8,4,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,86.7,135.7,150,1,0,0,LOW
+tramadol,Ultracet / Tramazac,79.8,138.4,400,3,0,0,LOW
+diclofenac,Voveran / Dynapar,50.5,174.0,150,1,1,0,HIGH
+alprazolam,Alprax / Restyl,58.8,1.4,4,2,0,0,LOW
+alprazolam,Alprax / Restyl,75.3,6.1,4,2,0,0,HIGH
+metformin,Glycomet / Glucophage,79.0,5014.7,2550,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,49.6,335.0,150,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,99.8,14.6,10,1,0,0,HIGH
+metformin,Glycomet / Glucophage,91.2,909.0,2550,1,0,0,LOW
+cetirizine,Cetzine / Okacet,98.3,7.4,10,1,0,0,LOW
+aspirin,Ecosprin / Disprin,61.4,1993.0,4000,1,0,0,LOW
+tramadol,Ultracet / Tramazac,104.2,929.9,400,1,0,1,HIGH
+tramadol,Ultracet / Tramazac,77.4,488.6,400,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,97.4,58.4,150,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,87.9,898.6,2400,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,40.7,194.0,200,1,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,47.4,1799.9,4000,2,0,0,LOW
+cetirizine,Cetzine / Okacet,99.9,5.4,10,1,0,0,LOW
+tramadol,Ultracet / Tramazac,98.2,211.0,400,2,0,0,LOW
+cetirizine,Cetzine / Okacet,76.1,10.9,10,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,103.9,11.9,10,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,85.8,3489.3,4000,2,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,54.0,1725.6,4000,3,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,91.9,3680.4,4000,2,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,49.3,23.3,10,3,0,1,HIGH
+diphenhydramine,Benadryl,86.4,696.9,300,2,1,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,46.7,4603.1,4000,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,52.5,83.2,200,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,41.0,2545.2,2400,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,77.3,9108.6,4000,1,0,0,HIGH
+alprazolam,Alprax / Restyl,98.7,4.0,4,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,80.1,8.3,4,2,0,0,HIGH
+alprazolam,Alprax / Restyl,76.9,1.2,4,1,0,0,LOW
+alprazolam,Alprax / Restyl,70.6,3.7,4,3,0,0,HIGH
+cetirizine,Cetzine / Okacet,91.3,10.4,10,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,89.9,5509.4,4000,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,91.5,4155.2,2400,1,0,0,HIGH
+alprazolam,Alprax / Restyl,64.9,4.7,4,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,83.1,183.5,150,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,76.1,7.4,10,1,0,0,LOW
+diphenhydramine,Benadryl,61.3,191.1,300,2,1,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,89.2,6369.3,4000,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,59.5,11.3,10,2,1,0,HIGH
+metformin,Glycomet / Glucophage,40.5,2595.0,2550,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,40.1,4966.8,4000,2,0,0,HIGH
+metformin,Glycomet / Glucophage,65.6,4322.2,2550,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,52.2,72.1,150,1,1,0,LOW
+diclofenac,Voveran / Dynapar,48.7,129.9,150,2,1,0,HIGH
+diclofenac,Voveran / Dynapar,45.5,267.0,150,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,69.5,75.7,150,1,0,0,LOW
+metformin,Glycomet / Glucophage,72.4,3995.7,2550,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,76.9,7235.8,4000,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,103.9,336.1,400,1,0,1,MEDIUM
+ibuprofen,Brufen / Combiflam,84.5,2606.5,2400,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,73.3,4.6,4,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,87.3,2352.9,4000,1,0,0,LOW
+aspirin,Ecosprin / Disprin,92.6,5416.2,4000,1,1,0,HIGH
+aspirin,Ecosprin / Disprin,48.6,1674.3,4000,2,1,0,MEDIUM
+diclofenac,Voveran / Dynapar,82.8,70.8,150,1,1,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,62.3,1202.6,4000,2,1,0,LOW
+diphenhydramine,Benadryl,90.1,117.8,300,1,1,1,MEDIUM
+aspirin,Ecosprin / Disprin,89.1,3701.5,4000,1,1,0,MEDIUM
+tramadol,Ultracet / Tramazac,55.2,623.8,400,2,0,0,HIGH
+alprazolam,Alprax / Restyl,64.8,1.8,4,3,0,0,MEDIUM
+diphenhydramine,Benadryl,79.7,192.4,300,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,87.7,328.9,200,3,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,83.7,2996.1,4000,2,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,56.4,5299.4,4000,2,1,0,HIGH
+metformin,Glycomet / Glucophage,81.5,1720.9,2550,1,1,0,MEDIUM
+metformin,Glycomet / Glucophage,92.2,2303.2,2550,1,1,0,MEDIUM
+alprazolam,Alprax / Restyl,100.0,4.1,4,1,1,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,64.9,3533.7,4000,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,79.7,210.4,200,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,86.5,3.6,4,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,100.6,3855.6,4000,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,71.1,2.0,4,1,0,0,LOW
+alprazolam,Alprax / Restyl,47.9,5.0,4,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,63.7,2382.3,2400,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,102.9,2585.8,4000,2,0,0,LOW
+ibuprofen,Brufen / Combiflam,97.5,1230.7,2400,2,0,0,LOW
+alprazolam,Alprax / Restyl,65.3,4.4,4,3,0,1,HIGH
+cetirizine,Cetzine / Okacet,91.2,21.8,10,1,1,0,HIGH
+tramadol,Ultracet / Tramazac,49.7,239.0,400,1,0,0,LOW
+metformin,Glycomet / Glucophage,43.0,1710.5,2550,3,1,0,HIGH
+ibuprofen,Brufen / Combiflam,69.7,845.8,2400,1,0,0,LOW
+metformin,Glycomet / Glucophage,54.3,5572.1,2550,2,0,0,HIGH
+metformin,Glycomet / Glucophage,75.5,1129.5,2550,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,57.8,1690.9,2400,1,1,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,48.7,2898.5,4000,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,40.5,4542.5,4000,1,1,0,HIGH
+alprazolam,Alprax / Restyl,85.0,4.4,4,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,51.7,3138.1,2550,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,52.5,393.1,200,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,58.0,234.1,200,1,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,43.5,6186.3,4000,2,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,46.8,1125.9,4000,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,86.9,297.3,200,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,61.2,2754.5,2400,2,0,0,HIGH
+metformin,Glycomet / Glucophage,71.5,2337.1,2550,1,0,0,LOW
+alprazolam,Alprax / Restyl,86.8,2.5,4,1,0,1,LOW
+ibuprofen,Brufen / Combiflam,95.4,2224.2,2400,2,1,0,HIGH
+metformin,Glycomet / Glucophage,98.9,2742.7,2550,2,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,78.5,418.4,200,2,0,0,HIGH
+diphenhydramine,Benadryl,77.7,428.9,300,2,0,1,HIGH
+alprazolam,Alprax / Restyl,87.7,6.8,4,2,0,1,HIGH
+tramadol,Ultracet / Tramazac,89.0,407.4,400,1,0,1,MEDIUM
+alprazolam,Alprax / Restyl,83.5,7.6,4,1,0,0,HIGH
+diphenhydramine,Benadryl,52.0,231.9,300,2,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,74.5,20.6,10,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,80.3,4432.3,2400,1,0,0,HIGH
+diphenhydramine,Benadryl,63.8,437.9,300,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,103.8,270.8,150,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,60.8,157.8,200,1,0,0,LOW
+alprazolam,Alprax / Restyl,72.6,7.5,4,2,0,1,HIGH
+ibuprofen,Brufen / Combiflam,52.2,1872.9,2400,1,1,0,MEDIUM
+ibuprofen,Brufen / Combiflam,50.7,761.3,2400,1,0,0,LOW
+aspirin,Ecosprin / Disprin,67.1,4893.5,4000,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,52.3,8847.4,4000,2,0,0,HIGH
+cetirizine,Cetzine / Okacet,82.6,20.2,10,2,0,1,HIGH
+diclofenac,Voveran / Dynapar,98.4,175.2,150,3,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,49.6,1682.5,4000,2,0,0,LOW
+diclofenac,Voveran / Dynapar,94.6,99.9,150,1,1,0,MEDIUM
+metformin,Glycomet / Glucophage,48.2,1035.9,2550,2,1,0,MEDIUM
+diclofenac,Voveran / Dynapar,64.2,86.1,150,1,0,0,LOW
+diclofenac,Voveran / Dynapar,101.6,354.9,150,3,0,0,HIGH
+aspirin,Ecosprin / Disprin,70.8,9511.9,4000,2,1,0,HIGH
+alprazolam,Alprax / Restyl,62.0,5.2,4,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,69.0,398.2,200,1,1,0,HIGH
+aspirin,Ecosprin / Disprin,52.7,1200.6,4000,3,0,0,LOW
+alprazolam,Alprax / Restyl,60.7,4.9,4,1,0,0,MEDIUM
+diphenhydramine,Benadryl,64.2,712.3,300,1,0,0,HIGH
+diphenhydramine,Benadryl,92.2,352.3,300,2,0,0,HIGH
+metformin,Glycomet / Glucophage,45.6,2665.0,2550,1,1,0,HIGH
+diphenhydramine,Benadryl,45.7,519.8,300,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,52.1,215.2,200,2,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,88.1,467.4,400,3,1,0,HIGH
+aspirin,Ecosprin / Disprin,67.1,2180.5,4000,2,0,0,LOW
+ibuprofen,Brufen / Combiflam,78.9,2513.7,2400,2,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,64.3,3734.1,2400,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,63.2,150.1,150,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,73.4,1703.7,2400,1,1,0,MEDIUM
+aspirin,Ecosprin / Disprin,57.6,4005.5,4000,2,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,58.3,286.9,400,1,0,1,MEDIUM
+aceclofenac,Zerodol / Hifenac,91.7,469.2,200,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,67.1,1919.1,2400,1,0,0,LOW
+cetirizine,Cetzine / Okacet,49.0,12.5,10,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,54.5,1833.8,2400,1,1,0,MEDIUM
+diphenhydramine,Benadryl,84.9,267.1,300,1,0,0,LOW
+tramadol,Ultracet / Tramazac,78.6,485.7,400,2,1,0,HIGH
+metformin,Glycomet / Glucophage,53.4,2016.3,2550,1,0,0,LOW
+aspirin,Ecosprin / Disprin,101.7,7322.9,4000,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,46.4,1432.5,2400,3,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,40.3,923.7,400,1,0,1,HIGH
+ibuprofen,Brufen / Combiflam,51.8,1110.9,2400,1,1,0,LOW
+cetirizine,Cetzine / Okacet,48.0,21.3,10,1,0,1,HIGH
+alprazolam,Alprax / Restyl,47.5,4.4,4,1,0,0,MEDIUM
+diphenhydramine,Benadryl,52.3,540.7,300,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,65.8,2697.2,2400,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,88.2,1885.1,2400,1,0,0,LOW
+diphenhydramine,Benadryl,48.0,473.3,300,2,0,0,HIGH
+diphenhydramine,Benadryl,63.1,715.7,300,1,1,1,HIGH
+aspirin,Ecosprin / Disprin,71.8,5175.5,4000,1,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,103.2,5736.5,4000,2,1,0,HIGH
+tramadol,Ultracet / Tramazac,89.9,375.5,400,1,0,0,LOW
+tramadol,Ultracet / Tramazac,75.5,328.6,400,1,0,1,MEDIUM
+alprazolam,Alprax / Restyl,42.3,8.6,4,1,0,1,HIGH
+diphenhydramine,Benadryl,71.7,603.7,300,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,72.9,355.0,150,2,1,0,HIGH
+aspirin,Ecosprin / Disprin,60.8,3510.4,4000,2,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,64.7,5.1,10,2,0,0,LOW
+metformin,Glycomet / Glucophage,45.5,1690.1,2550,1,0,0,LOW
+alprazolam,Alprax / Restyl,82.8,2.0,4,2,0,0,LOW
+diphenhydramine,Benadryl,77.1,545.0,300,2,0,0,HIGH
+cetirizine,Cetzine / Okacet,50.8,14.9,10,2,1,0,HIGH
+tramadol,Ultracet / Tramazac,53.9,163.6,400,2,1,0,MEDIUM
+metformin,Glycomet / Glucophage,46.2,2259.9,2550,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,82.3,4208.4,2400,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,80.6,2087.7,4000,2,0,0,LOW
+diclofenac,Voveran / Dynapar,77.5,185.3,150,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,95.4,2025.0,2550,1,0,0,LOW
+diclofenac,Voveran / Dynapar,55.6,173.8,150,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,81.2,1818.2,2400,1,0,0,LOW
+diphenhydramine,Benadryl,55.5,261.2,300,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,53.1,3485.5,4000,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,102.6,2166.0,4000,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,98.5,1186.1,2400,1,1,0,LOW
+diclofenac,Voveran / Dynapar,55.3,209.6,150,2,1,0,HIGH
+tramadol,Ultracet / Tramazac,56.4,381.1,400,1,0,1,MEDIUM
+aceclofenac,Zerodol / Hifenac,100.8,180.3,200,1,0,0,LOW
+metformin,Glycomet / Glucophage,43.6,3541.4,2550,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,97.2,4006.3,4000,1,1,0,HIGH
+metformin,Glycomet / Glucophage,42.3,3371.9,2550,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,81.5,8164.7,4000,2,1,0,HIGH
+diphenhydramine,Benadryl,40.5,366.5,300,1,1,1,HIGH
+aceclofenac,Zerodol / Hifenac,95.9,324.3,200,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,93.5,2504.9,2400,2,1,0,HIGH
+ibuprofen,Brufen / Combiflam,93.6,3986.7,2400,2,0,0,HIGH
+cetirizine,Cetzine / Okacet,69.5,19.9,10,1,0,1,HIGH
+aceclofenac,Zerodol / Hifenac,80.8,288.0,200,2,1,0,HIGH
+diclofenac,Voveran / Dynapar,95.1,175.4,150,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,84.7,175.8,150,1,0,0,MEDIUM
+diphenhydramine,Benadryl,101.4,702.3,300,2,0,0,HIGH
+alprazolam,Alprax / Restyl,52.9,3.7,4,2,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,101.6,171.0,150,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,86.4,239.2,200,2,0,0,HIGH
+diphenhydramine,Benadryl,95.7,474.8,300,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,58.9,4403.6,4000,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,40.7,4920.1,2400,1,0,0,HIGH
+diphenhydramine,Benadryl,87.8,269.1,300,3,0,1,HIGH
+metformin,Glycomet / Glucophage,101.1,2117.3,2550,1,0,0,LOW
+diphenhydramine,Benadryl,59.7,709.1,300,1,0,1,HIGH
+alprazolam,Alprax / Restyl,100.5,6.5,4,1,0,1,HIGH
+diclofenac,Voveran / Dynapar,72.4,145.4,150,1,1,0,MEDIUM
+metformin,Glycomet / Glucophage,93.9,2055.4,2550,1,1,0,MEDIUM
+diclofenac,Voveran / Dynapar,76.1,120.6,150,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,70.6,4168.7,4000,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,71.5,218.3,400,1,0,1,LOW
+diclofenac,Voveran / Dynapar,88.7,111.5,150,1,1,0,MEDIUM
+tramadol,Ultracet / Tramazac,89.8,487.6,400,2,1,1,HIGH
+ibuprofen,Brufen / Combiflam,65.6,1450.1,2400,1,0,0,LOW
+alprazolam,Alprax / Restyl,69.5,3.3,4,2,1,1,HIGH
+metformin,Glycomet / Glucophage,48.4,1958.3,2550,2,0,0,MEDIUM
+metformin,Glycomet / Glucophage,64.8,2370.0,2550,1,1,0,MEDIUM
+diclofenac,Voveran / Dynapar,65.3,73.7,150,1,0,0,LOW
+diphenhydramine,Benadryl,87.8,363.7,300,2,1,0,HIGH
+alprazolam,Alprax / Restyl,69.0,1.9,4,2,1,0,MEDIUM
+diphenhydramine,Benadryl,81.0,710.9,300,1,0,1,HIGH
+alprazolam,Alprax / Restyl,74.3,2.6,4,3,0,1,HIGH
+diclofenac,Voveran / Dynapar,84.5,262.1,150,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,73.4,7158.8,4000,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,78.1,3465.4,4000,1,0,0,LOW
+diphenhydramine,Benadryl,42.9,485.4,300,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,62.2,3203.5,4000,2,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,68.2,3060.4,2400,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,87.2,5005.9,2550,2,0,0,HIGH
+diphenhydramine,Benadryl,92.3,90.8,300,2,0,1,LOW
+alprazolam,Alprax / Restyl,82.2,7.9,4,1,0,0,HIGH
+alprazolam,Alprax / Restyl,67.4,4.8,4,3,0,0,HIGH
+metformin,Glycomet / Glucophage,55.8,3017.9,2550,1,0,0,MEDIUM
+diphenhydramine,Benadryl,103.7,581.8,300,3,0,1,HIGH
+tramadol,Ultracet / Tramazac,78.4,449.9,400,1,0,1,HIGH
+metformin,Glycomet / Glucophage,60.5,3081.0,2550,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,69.1,9.2,10,1,0,1,MEDIUM
+cetirizine,Cetzine / Okacet,99.9,11.4,10,2,0,0,HIGH
+cetirizine,Cetzine / Okacet,91.7,11.9,10,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,53.0,134.9,150,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,105.0,1861.1,4000,2,1,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,92.4,6073.7,4000,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,91.0,7.1,10,2,1,0,MEDIUM
+ibuprofen,Brufen / Combiflam,85.9,1934.4,2400,3,1,0,HIGH
+metformin,Glycomet / Glucophage,90.8,2087.0,2550,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,99.2,352.7,200,1,1,0,HIGH
+diclofenac,Voveran / Dynapar,82.1,137.1,150,3,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,55.9,2941.9,4000,1,0,0,LOW
+diphenhydramine,Benadryl,63.4,275.7,300,2,0,0,MEDIUM
+diphenhydramine,Benadryl,98.4,246.3,300,1,1,0,MEDIUM
+tramadol,Ultracet / Tramazac,101.3,120.3,400,1,0,1,LOW
+diclofenac,Voveran / Dynapar,98.7,311.0,150,2,1,0,HIGH
+diphenhydramine,Benadryl,66.1,482.1,300,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,79.7,797.6,400,2,0,0,HIGH
+cetirizine,Cetzine / Okacet,97.7,10.2,10,1,0,1,MEDIUM
+diclofenac,Voveran / Dynapar,73.8,141.5,150,1,1,0,MEDIUM
+diclofenac,Voveran / Dynapar,41.5,160.6,150,2,1,0,HIGH
+ibuprofen,Brufen / Combiflam,87.6,1811.9,2400,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,69.2,1424.3,2400,2,1,0,MEDIUM
+metformin,Glycomet / Glucophage,86.5,2071.9,2550,1,0,0,LOW
+metformin,Glycomet / Glucophage,83.7,2709.8,2550,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,69.5,3.4,10,1,1,0,LOW
+alprazolam,Alprax / Restyl,45.1,4.1,4,2,0,0,MEDIUM
+alprazolam,Alprax / Restyl,84.8,3.3,4,1,0,0,LOW
+diclofenac,Voveran / Dynapar,102.9,160.0,150,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,64.0,328.4,400,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,64.1,2027.1,2400,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,100.9,5874.8,4000,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,44.4,10.5,10,3,1,0,HIGH
+metformin,Glycomet / Glucophage,48.6,5427.2,2550,1,1,0,HIGH
+cetirizine,Cetzine / Okacet,45.8,11.0,10,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,87.8,8.3,4,2,1,1,HIGH
+ibuprofen,Brufen / Combiflam,81.9,722.6,2400,3,0,0,LOW
+alprazolam,Alprax / Restyl,72.7,1.0,4,1,0,0,LOW
+metformin,Glycomet / Glucophage,68.9,1872.1,2550,1,1,0,MEDIUM
+cetirizine,Cetzine / Okacet,68.4,12.0,10,1,1,0,HIGH
+aspirin,Ecosprin / Disprin,49.4,3579.8,4000,2,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,51.8,6.8,10,1,0,1,MEDIUM
+ibuprofen,Brufen / Combiflam,43.4,3671.0,2400,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,57.5,1058.4,2400,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,57.5,6163.2,4000,2,0,0,HIGH
+metformin,Glycomet / Glucophage,66.4,765.9,2550,1,1,0,LOW
+aceclofenac,Zerodol / Hifenac,74.9,100.9,200,2,1,0,MEDIUM
+metformin,Glycomet / Glucophage,58.8,2193.5,2550,1,0,0,LOW
+diphenhydramine,Benadryl,105.0,282.9,300,1,0,0,LOW
+aspirin,Ecosprin / Disprin,45.8,4735.6,4000,2,0,0,HIGH
+tramadol,Ultracet / Tramazac,102.2,450.4,400,3,0,1,HIGH
+cetirizine,Cetzine / Okacet,62.2,12.8,10,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,98.6,9122.4,4000,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,91.2,3108.7,2400,1,0,0,MEDIUM
+diphenhydramine,Benadryl,93.8,640.6,300,3,0,1,HIGH
+aceclofenac,Zerodol / Hifenac,68.9,316.1,200,1,0,0,HIGH
+metformin,Glycomet / Glucophage,80.6,2412.9,2550,1,0,0,LOW
+metformin,Glycomet / Glucophage,53.6,3009.6,2550,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,52.6,277.3,400,1,0,1,MEDIUM
+aspirin,Ecosprin / Disprin,100.7,4814.4,4000,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,79.9,481.8,400,2,1,1,HIGH
+cetirizine,Cetzine / Okacet,68.1,9.7,10,1,0,1,MEDIUM
+aceclofenac,Zerodol / Hifenac,43.1,213.5,200,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,92.5,2152.6,2550,3,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,60.2,6.3,10,1,0,1,LOW
+aspirin,Ecosprin / Disprin,56.1,4935.7,4000,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,90.4,4735.0,2400,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,64.5,3136.2,4000,3,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,79.7,2036.4,4000,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,80.1,5178.5,2400,1,0,0,HIGH
+diphenhydramine,Benadryl,97.2,186.5,300,1,0,1,LOW
+ibuprofen,Brufen / Combiflam,40.8,5324.4,2400,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,67.4,6.8,10,1,0,0,LOW
+cetirizine,Cetzine / Okacet,60.2,11.6,10,2,0,0,HIGH
+tramadol,Ultracet / Tramazac,78.1,735.2,400,2,0,1,HIGH
+aceclofenac,Zerodol / Hifenac,81.6,177.3,200,2,1,0,HIGH
+metformin,Glycomet / Glucophage,85.0,2756.0,2550,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,96.9,9.2,4,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,71.2,235.5,200,1,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,63.6,3486.8,4000,1,0,0,LOW
+cetirizine,Cetzine / Okacet,42.9,9.4,10,2,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,52.7,206.3,150,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,62.0,2491.0,2400,2,1,0,HIGH
+metformin,Glycomet / Glucophage,97.3,1981.4,2550,2,0,0,MEDIUM
+diphenhydramine,Benadryl,85.1,132.2,300,2,0,0,LOW
+aspirin,Ecosprin / Disprin,91.3,1786.4,4000,2,1,0,MEDIUM
+alprazolam,Alprax / Restyl,53.6,1.2,4,1,0,0,LOW
+tramadol,Ultracet / Tramazac,64.3,828.9,400,2,0,0,HIGH
+aspirin,Ecosprin / Disprin,77.8,2531.5,4000,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,65.7,241.3,200,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,59.2,3136.6,2400,2,0,0,HIGH
+alprazolam,Alprax / Restyl,68.1,1.9,4,1,0,0,LOW
+cetirizine,Cetzine / Okacet,98.6,4.3,10,2,1,1,MEDIUM
+ibuprofen,Brufen / Combiflam,63.4,2376.4,2400,1,1,0,MEDIUM
+aspirin,Ecosprin / Disprin,52.4,8938.8,4000,2,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,90.1,3980.7,4000,2,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,70.7,4627.4,4000,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,70.8,424.7,200,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,60.3,870.5,2400,1,1,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,64.4,2386.0,4000,1,0,0,LOW
+cetirizine,Cetzine / Okacet,62.1,17.2,10,1,0,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,99.9,6545.9,4000,2,1,0,HIGH
+metformin,Glycomet / Glucophage,96.4,4348.6,2550,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,77.0,5.2,10,2,0,0,LOW
+metformin,Glycomet / Glucophage,71.8,2262.1,2550,1,0,0,LOW
+tramadol,Ultracet / Tramazac,44.5,424.9,400,1,1,1,HIGH
+diphenhydramine,Benadryl,71.1,87.4,300,2,0,0,LOW
+alprazolam,Alprax / Restyl,50.3,6.0,4,2,0,1,HIGH
+diclofenac,Voveran / Dynapar,69.0,164.4,150,3,1,0,HIGH
+alprazolam,Alprax / Restyl,70.1,3.6,4,1,1,0,MEDIUM
+diphenhydramine,Benadryl,79.8,463.2,300,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,85.4,46.1,150,1,0,0,LOW
+aspirin,Ecosprin / Disprin,83.3,4573.4,4000,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,104.7,2162.5,2400,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,72.9,410.3,200,1,0,0,HIGH
+diphenhydramine,Benadryl,95.6,146.4,300,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,45.4,2731.9,2400,2,1,0,HIGH
+diclofenac,Voveran / Dynapar,94.5,210.2,150,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,84.0,1368.4,4000,2,0,0,LOW
+alprazolam,Alprax / Restyl,85.3,8.0,4,2,0,0,HIGH
+alprazolam,Alprax / Restyl,43.4,1.0,4,1,0,1,LOW
+diphenhydramine,Benadryl,41.8,77.6,300,1,1,0,LOW
+diclofenac,Voveran / Dynapar,87.1,159.0,150,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,100.7,97.4,200,1,0,0,LOW
+diphenhydramine,Benadryl,82.5,453.3,300,2,0,1,HIGH
+ibuprofen,Brufen / Combiflam,97.6,1192.0,2400,2,1,0,MEDIUM
+metformin,Glycomet / Glucophage,51.1,6066.0,2550,1,1,0,HIGH
+diclofenac,Voveran / Dynapar,61.6,243.4,150,1,0,0,HIGH
+metformin,Glycomet / Glucophage,99.3,5369.5,2550,1,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,41.4,181.7,200,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,48.9,6753.4,4000,1,1,0,HIGH
+metformin,Glycomet / Glucophage,104.3,3065.5,2550,2,1,0,HIGH
+tramadol,Ultracet / Tramazac,91.5,199.6,400,2,0,1,MEDIUM
+tramadol,Ultracet / Tramazac,43.5,869.5,400,2,0,1,HIGH
+cetirizine,Cetzine / Okacet,51.9,6.3,10,1,1,0,MEDIUM
+diclofenac,Voveran / Dynapar,46.0,90.8,150,1,0,0,LOW
+alprazolam,Alprax / Restyl,60.2,2.7,4,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,57.7,178.2,200,1,0,0,LOW
+diphenhydramine,Benadryl,72.8,347.0,300,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,78.7,4573.6,4000,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,79.4,117.3,400,3,0,0,LOW
+cetirizine,Cetzine / Okacet,71.9,12.3,10,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,66.6,4076.9,2400,1,1,0,HIGH
+aspirin,Ecosprin / Disprin,90.1,8273.6,4000,2,0,0,HIGH
+diphenhydramine,Benadryl,100.2,286.4,300,2,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,57.0,232.5,150,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,40.8,166.7,150,2,1,0,HIGH
+ibuprofen,Brufen / Combiflam,73.7,2459.9,2400,2,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,82.8,691.7,400,2,0,0,HIGH
+cetirizine,Cetzine / Okacet,92.9,21.1,10,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,46.3,4091.8,4000,2,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,52.1,3.3,10,1,1,1,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,88.7,3739.3,4000,1,1,0,MEDIUM
+ibuprofen,Brufen / Combiflam,96.4,2338.4,2400,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,71.1,130.7,200,2,1,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,46.3,3451.3,4000,3,0,0,HIGH
+cetirizine,Cetzine / Okacet,79.3,11.3,10,2,1,0,HIGH
+diphenhydramine,Benadryl,79.7,250.6,300,1,0,0,LOW
+diclofenac,Voveran / Dynapar,41.7,48.6,150,1,0,0,LOW
+alprazolam,Alprax / Restyl,73.5,3.4,4,1,0,1,MEDIUM
+cetirizine,Cetzine / Okacet,84.1,3.9,10,1,1,0,LOW
+alprazolam,Alprax / Restyl,104.1,4.9,4,2,0,0,HIGH
+metformin,Glycomet / Glucophage,91.0,1734.0,2550,1,0,0,LOW
+tramadol,Ultracet / Tramazac,104.2,483.8,400,2,0,1,HIGH
+ibuprofen,Brufen / Combiflam,46.9,2091.4,2400,3,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,86.7,404.9,200,1,0,0,HIGH
+alprazolam,Alprax / Restyl,45.9,9.3,4,1,0,0,HIGH
+diphenhydramine,Benadryl,82.5,216.3,300,1,0,1,MEDIUM
+ibuprofen,Brufen / Combiflam,62.1,5601.3,2400,1,1,0,HIGH
+diphenhydramine,Benadryl,77.5,265.2,300,3,0,1,HIGH
+diclofenac,Voveran / Dynapar,73.8,256.6,150,2,0,0,HIGH
+aspirin,Ecosprin / Disprin,94.4,2199.6,4000,2,1,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,78.9,5603.0,4000,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,72.2,201.4,200,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,85.5,239.5,200,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,104.4,148.7,150,2,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,87.2,823.7,400,1,0,0,HIGH
+metformin,Glycomet / Glucophage,96.3,4096.9,2550,1,0,0,HIGH
+alprazolam,Alprax / Restyl,58.9,8.5,4,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,84.1,2202.2,2400,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,46.2,5279.3,4000,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,80.8,131.0,150,1,0,0,LOW
+diclofenac,Voveran / Dynapar,82.4,325.0,150,1,0,0,HIGH
+diphenhydramine,Benadryl,57.9,192.6,300,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,41.5,314.4,200,1,0,0,HIGH
+diphenhydramine,Benadryl,71.5,191.0,300,1,0,0,LOW
+tramadol,Ultracet / Tramazac,52.0,757.6,400,2,0,1,HIGH
+metformin,Glycomet / Glucophage,75.0,1890.3,2550,3,1,0,HIGH
+diclofenac,Voveran / Dynapar,96.0,129.3,150,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,82.4,60.5,200,3,0,0,LOW
+cetirizine,Cetzine / Okacet,102.8,3.5,10,1,1,0,LOW
+aspirin,Ecosprin / Disprin,82.8,8209.7,4000,3,1,0,HIGH
+metformin,Glycomet / Glucophage,75.0,958.6,2550,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,102.2,122.3,200,2,0,0,LOW
+tramadol,Ultracet / Tramazac,56.6,191.6,400,3,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,74.8,359.2,150,2,0,0,HIGH
+metformin,Glycomet / Glucophage,82.7,1892.9,2550,1,1,0,MEDIUM
+diphenhydramine,Benadryl,41.7,183.6,300,2,0,1,MEDIUM
+ibuprofen,Brufen / Combiflam,63.6,1080.3,2400,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,64.6,292.1,200,2,0,0,HIGH
+alprazolam,Alprax / Restyl,46.2,4.3,4,2,1,1,HIGH
+diphenhydramine,Benadryl,51.7,647.8,300,1,1,0,HIGH
+diclofenac,Voveran / Dynapar,56.8,99.3,150,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,99.7,8585.5,4000,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,68.5,156.4,150,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,59.8,245.9,200,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,87.4,3181.1,2400,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,102.5,4233.5,4000,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,85.4,919.4,400,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,55.9,22.0,10,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,83.8,116.9,150,1,0,0,LOW
+cetirizine,Cetzine / Okacet,101.9,5.0,10,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,58.9,3030.1,2400,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,100.4,4244.2,4000,2,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,63.1,2477.3,4000,1,0,0,LOW
+diphenhydramine,Benadryl,63.0,407.0,300,2,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,50.1,3792.7,4000,1,1,0,MEDIUM
+tramadol,Ultracet / Tramazac,92.8,126.1,400,1,0,1,LOW
+aceclofenac,Zerodol / Hifenac,47.2,182.4,200,3,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,101.6,248.7,200,1,1,0,HIGH
+diclofenac,Voveran / Dynapar,61.1,274.8,150,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,102.2,1741.5,2400,2,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,67.9,8.6,10,1,1,1,HIGH
+diclofenac,Voveran / Dynapar,87.4,145.4,150,3,0,0,HIGH
+diphenhydramine,Benadryl,52.9,617.8,300,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,54.9,49.4,150,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,96.2,1147.7,2400,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,73.1,3914.7,4000,3,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,60.8,263.9,200,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,99.1,3728.4,4000,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,84.4,3643.3,4000,2,0,0,MEDIUM
+metformin,Glycomet / Glucophage,64.2,1632.4,2550,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,42.7,1994.4,2400,2,1,0,HIGH
+ibuprofen,Brufen / Combiflam,101.2,1491.4,2400,1,0,0,LOW
+diclofenac,Voveran / Dynapar,52.5,339.0,150,3,1,0,HIGH
+alprazolam,Alprax / Restyl,80.9,7.2,4,3,0,1,HIGH
+metformin,Glycomet / Glucophage,57.8,2117.8,2550,2,0,0,MEDIUM
+diphenhydramine,Benadryl,72.2,318.1,300,2,0,0,MEDIUM
+diphenhydramine,Benadryl,79.5,573.6,300,2,1,0,HIGH
+alprazolam,Alprax / Restyl,72.7,3.8,4,2,0,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,74.7,4437.8,4000,3,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,81.8,1597.6,4000,2,0,0,LOW
+cetirizine,Cetzine / Okacet,61.1,8.2,10,1,0,1,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,80.7,3994.6,4000,1,1,0,MEDIUM
+tramadol,Ultracet / Tramazac,82.7,770.0,400,2,0,0,HIGH
+metformin,Glycomet / Glucophage,75.8,3994.4,2550,2,1,0,HIGH
+diphenhydramine,Benadryl,50.1,343.0,300,1,0,1,HIGH
+diclofenac,Voveran / Dynapar,52.3,81.6,150,1,1,0,LOW
+diphenhydramine,Benadryl,84.7,274.8,300,3,1,1,HIGH
+tramadol,Ultracet / Tramazac,48.9,345.8,400,1,1,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,48.6,9320.0,4000,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,75.3,1778.3,2400,1,0,0,LOW
+alprazolam,Alprax / Restyl,93.0,6.2,4,2,0,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,46.7,1712.2,4000,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,67.8,303.5,200,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,72.0,2274.2,2400,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,63.4,1931.6,2400,1,0,0,LOW
+metformin,Glycomet / Glucophage,51.8,5210.6,2550,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,57.6,3750.1,2400,2,1,0,HIGH
+diclofenac,Voveran / Dynapar,90.6,137.6,150,2,0,0,MEDIUM
+diphenhydramine,Benadryl,102.4,125.1,300,2,0,0,LOW
+alprazolam,Alprax / Restyl,85.1,6.6,4,3,0,0,HIGH
+tramadol,Ultracet / Tramazac,74.7,679.4,400,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,85.7,78.2,200,1,0,0,LOW
+diclofenac,Voveran / Dynapar,99.9,42.9,150,1,0,0,LOW
+tramadol,Ultracet / Tramazac,103.2,319.1,400,2,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,64.5,252.6,150,1,0,0,HIGH
+alprazolam,Alprax / Restyl,94.4,3.1,4,1,0,0,LOW
+diphenhydramine,Benadryl,49.7,633.9,300,3,0,0,HIGH
+alprazolam,Alprax / Restyl,90.8,5.8,4,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,65.8,7111.6,4000,2,1,0,HIGH
+tramadol,Ultracet / Tramazac,59.9,154.6,400,1,1,1,MEDIUM
+aceclofenac,Zerodol / Hifenac,66.0,439.5,200,2,0,0,HIGH
+alprazolam,Alprax / Restyl,71.0,2.6,4,2,0,1,MEDIUM
+ibuprofen,Brufen / Combiflam,46.8,1122.3,2400,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,53.8,615.8,2400,2,0,0,LOW
+aspirin,Ecosprin / Disprin,45.5,3510.0,4000,1,0,0,LOW
+aspirin,Ecosprin / Disprin,40.6,1856.0,4000,1,0,0,LOW
+cetirizine,Cetzine / Okacet,103.3,17.2,10,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,78.2,4354.7,4000,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,97.5,5443.7,2400,2,1,0,HIGH
+diclofenac,Voveran / Dynapar,104.6,293.1,150,3,0,0,HIGH
+diclofenac,Voveran / Dynapar,62.0,262.7,150,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,104.8,246.7,200,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,75.6,3325.5,4000,1,0,0,LOW
+aspirin,Ecosprin / Disprin,50.5,1672.3,4000,2,0,0,LOW
+alprazolam,Alprax / Restyl,103.6,2.8,4,3,0,1,HIGH
+aspirin,Ecosprin / Disprin,66.1,4870.7,4000,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,64.3,15.6,10,1,1,1,HIGH
+aceclofenac,Zerodol / Hifenac,85.5,184.1,200,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,54.5,2690.3,2400,2,1,0,HIGH
+alprazolam,Alprax / Restyl,47.1,3.6,4,2,0,1,HIGH
+cetirizine,Cetzine / Okacet,62.3,6.1,10,1,0,1,LOW
+alprazolam,Alprax / Restyl,49.5,4.3,4,1,1,0,HIGH
+alprazolam,Alprax / Restyl,53.9,3.5,4,1,0,1,MEDIUM
+ibuprofen,Brufen / Combiflam,57.8,2881.9,2400,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,52.0,4836.1,4000,1,0,0,MEDIUM
+diphenhydramine,Benadryl,71.3,349.7,300,1,0,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,76.5,8335.6,4000,2,0,0,HIGH
+cetirizine,Cetzine / Okacet,40.9,12.2,10,1,1,0,HIGH
+tramadol,Ultracet / Tramazac,86.9,894.9,400,1,1,1,HIGH
+aceclofenac,Zerodol / Hifenac,88.5,428.6,200,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,103.2,119.2,200,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,85.5,2490.8,2400,2,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,47.4,14.6,10,1,0,1,HIGH
+diphenhydramine,Benadryl,81.2,201.4,300,3,1,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,80.1,8467.9,4000,1,0,0,HIGH
+metformin,Glycomet / Glucophage,92.4,3040.0,2550,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,101.8,7.2,4,2,0,1,HIGH
+cetirizine,Cetzine / Okacet,90.8,9.6,10,2,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,40.3,174.5,200,2,0,0,MEDIUM
+metformin,Glycomet / Glucophage,60.6,4463.1,2550,3,0,0,HIGH
+diphenhydramine,Benadryl,93.9,422.1,300,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,73.6,21.7,10,1,0,1,HIGH
+aspirin,Ecosprin / Disprin,94.4,1381.7,4000,1,0,0,LOW
+metformin,Glycomet / Glucophage,49.9,6039.8,2550,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,103.9,220.9,150,2,0,0,HIGH
+tramadol,Ultracet / Tramazac,94.6,469.9,400,2,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,81.5,7133.6,4000,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,98.1,1222.7,4000,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,66.9,4416.1,4000,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,92.6,5.9,4,2,1,1,HIGH
+cetirizine,Cetzine / Okacet,104.6,5.4,10,1,0,1,LOW
+metformin,Glycomet / Glucophage,41.9,2701.9,2550,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,49.0,11.3,10,1,1,1,HIGH
+tramadol,Ultracet / Tramazac,82.4,470.2,400,3,0,1,HIGH
+aspirin,Ecosprin / Disprin,102.5,1246.9,4000,2,1,0,LOW
+alprazolam,Alprax / Restyl,68.2,4.4,4,2,0,0,HIGH
+metformin,Glycomet / Glucophage,62.9,2011.3,2550,3,0,0,MEDIUM
+diphenhydramine,Benadryl,59.1,333.5,300,1,0,0,MEDIUM
+diphenhydramine,Benadryl,91.4,266.5,300,1,0,1,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,86.6,1513.1,4000,1,0,0,LOW
+metformin,Glycomet / Glucophage,53.8,5295.2,2550,1,1,0,HIGH
+diphenhydramine,Benadryl,84.3,153.3,300,2,0,0,LOW
+diphenhydramine,Benadryl,47.8,156.5,300,1,0,0,LOW
+metformin,Glycomet / Glucophage,104.2,2475.8,2550,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,42.5,354.8,400,2,0,0,MEDIUM
+diphenhydramine,Benadryl,45.2,315.8,300,2,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,94.8,1950.3,2400,1,1,0,MEDIUM
+diphenhydramine,Benadryl,54.7,655.8,300,3,1,0,HIGH
+aspirin,Ecosprin / Disprin,97.4,3514.9,4000,1,0,0,LOW
+diphenhydramine,Benadryl,57.5,105.7,300,1,0,0,LOW
+diphenhydramine,Benadryl,81.4,319.0,300,2,1,1,HIGH
+alprazolam,Alprax / Restyl,54.7,5.4,4,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,85.2,300.4,200,1,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,71.7,425.6,200,2,1,0,HIGH
+aspirin,Ecosprin / Disprin,86.1,2572.7,4000,1,0,0,LOW
+alprazolam,Alprax / Restyl,96.4,4.7,4,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,82.1,862.9,2550,1,0,0,LOW
+aspirin,Ecosprin / Disprin,41.9,6251.0,4000,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,65.8,148.5,150,1,0,0,MEDIUM
+diphenhydramine,Benadryl,52.6,472.4,300,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,102.3,176.1,200,1,0,0,LOW
+aspirin,Ecosprin / Disprin,54.7,2488.5,4000,1,1,0,MEDIUM
+aspirin,Ecosprin / Disprin,72.2,7944.3,4000,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,52.0,5046.2,2400,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,50.8,5656.7,2400,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,103.3,116.8,150,1,1,0,MEDIUM
+metformin,Glycomet / Glucophage,40.1,1973.5,2550,1,1,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,74.1,183.4,200,2,0,0,MEDIUM
+alprazolam,Alprax / Restyl,87.8,3.8,4,1,1,1,HIGH
+cetirizine,Cetzine / Okacet,97.9,22.9,10,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,49.6,3783.6,4000,1,0,0,LOW
+diphenhydramine,Benadryl,63.4,704.5,300,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,98.4,493.5,400,3,0,1,HIGH
+metformin,Glycomet / Glucophage,67.1,3332.5,2550,2,1,0,HIGH
+ibuprofen,Brufen / Combiflam,68.2,2970.2,2400,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,70.3,295.7,150,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,92.0,3798.3,2400,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,68.0,3441.0,4000,2,1,0,HIGH
+tramadol,Ultracet / Tramazac,83.2,368.2,400,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,58.9,3704.5,2400,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,98.0,2622.8,2400,2,0,0,MEDIUM
+metformin,Glycomet / Glucophage,49.0,1812.0,2550,1,0,0,LOW
+metformin,Glycomet / Glucophage,100.3,2375.4,2550,1,0,0,LOW
+cetirizine,Cetzine / Okacet,72.7,10.0,10,1,0,1,MEDIUM
+tramadol,Ultracet / Tramazac,41.7,357.8,400,2,0,1,HIGH
+metformin,Glycomet / Glucophage,75.3,2484.7,2550,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,92.5,3.1,4,1,1,1,HIGH
+metformin,Glycomet / Glucophage,46.3,1082.1,2550,1,0,0,LOW
+tramadol,Ultracet / Tramazac,88.1,569.7,400,3,0,0,HIGH
+diclofenac,Voveran / Dynapar,59.6,186.9,150,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,40.0,1469.5,2400,1,0,0,LOW
+tramadol,Ultracet / Tramazac,68.8,113.4,400,2,1,0,LOW
+metformin,Glycomet / Glucophage,84.3,4469.9,2550,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,51.1,214.6,200,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,72.0,1659.1,2550,1,1,0,MEDIUM
+diclofenac,Voveran / Dynapar,41.8,162.0,150,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,68.9,3618.0,2550,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,63.3,248.7,150,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,82.6,247.0,150,2,0,0,HIGH
+aspirin,Ecosprin / Disprin,100.0,4749.3,4000,2,0,0,HIGH
+tramadol,Ultracet / Tramazac,90.4,651.8,400,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,41.9,3801.5,4000,3,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,103.8,147.0,200,2,0,0,MEDIUM
+diphenhydramine,Benadryl,100.0,390.8,300,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,100.0,6762.0,4000,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,71.9,3791.8,4000,2,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,45.6,52.9,200,2,1,0,LOW
+cetirizine,Cetzine / Okacet,90.3,16.5,10,2,1,0,HIGH
+alprazolam,Alprax / Restyl,52.4,4.7,4,2,0,1,HIGH
+ibuprofen,Brufen / Combiflam,68.5,1500.7,2400,2,0,0,LOW
+ibuprofen,Brufen / Combiflam,72.4,2569.9,2400,3,0,0,HIGH
+cetirizine,Cetzine / Okacet,44.4,13.5,10,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,65.9,4528.1,4000,3,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,42.1,2011.4,4000,1,0,0,LOW
+cetirizine,Cetzine / Okacet,100.1,6.5,10,2,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,62.5,1169.8,4000,2,0,0,LOW
+diclofenac,Voveran / Dynapar,57.6,275.8,150,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,41.4,437.0,200,2,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,75.9,4634.5,4000,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,68.5,1891.9,2400,1,1,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,55.1,422.4,200,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,96.8,3528.7,4000,1,0,0,LOW
+cetirizine,Cetzine / Okacet,79.2,12.5,10,1,0,1,HIGH
+aspirin,Ecosprin / Disprin,101.0,1494.1,4000,1,0,0,LOW
+cetirizine,Cetzine / Okacet,90.7,11.1,10,1,0,1,HIGH
+cetirizine,Cetzine / Okacet,98.5,6.7,10,3,1,0,HIGH
+aspirin,Ecosprin / Disprin,88.2,1505.8,4000,1,0,0,LOW
+alprazolam,Alprax / Restyl,82.2,2.1,4,1,0,1,LOW
+ibuprofen,Brufen / Combiflam,43.9,2423.4,2400,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,64.7,129.2,200,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,99.2,3964.5,4000,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,62.2,6989.6,4000,3,1,0,HIGH
+ibuprofen,Brufen / Combiflam,76.0,3810.4,2400,1,0,0,HIGH
+metformin,Glycomet / Glucophage,90.0,1035.5,2550,1,0,0,LOW
+aspirin,Ecosprin / Disprin,45.6,4286.8,4000,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,82.8,2877.8,4000,1,0,0,LOW
+aspirin,Ecosprin / Disprin,95.1,2065.1,4000,3,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,54.2,630.1,400,1,1,0,HIGH
+aspirin,Ecosprin / Disprin,89.8,5620.1,4000,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,55.1,3727.4,4000,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,44.0,310.7,200,2,1,0,HIGH
+tramadol,Ultracet / Tramazac,86.7,398.6,400,1,0,1,MEDIUM
+metformin,Glycomet / Glucophage,64.1,2606.7,2550,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,61.8,11.1,10,2,0,1,HIGH
+diclofenac,Voveran / Dynapar,99.3,327.2,150,2,0,0,HIGH
+metformin,Glycomet / Glucophage,86.3,4906.9,2550,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,102.1,4570.9,2400,2,0,0,HIGH
+tramadol,Ultracet / Tramazac,87.6,426.3,400,2,0,1,HIGH
+aceclofenac,Zerodol / Hifenac,94.3,191.0,200,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,85.0,1240.8,2400,1,0,0,LOW
+cetirizine,Cetzine / Okacet,82.5,17.4,10,2,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,90.5,217.6,200,2,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,45.3,4600.0,2400,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,97.0,234.0,150,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,48.2,649.1,2400,1,1,0,LOW
+diphenhydramine,Benadryl,98.8,568.5,300,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,78.4,13.1,10,3,1,0,HIGH
+alprazolam,Alprax / Restyl,88.1,8.2,4,1,1,0,HIGH
+tramadol,Ultracet / Tramazac,45.4,672.7,400,1,0,1,HIGH
+metformin,Glycomet / Glucophage,58.2,1820.2,2550,1,1,0,MEDIUM
+metformin,Glycomet / Glucophage,73.0,2057.4,2550,3,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,68.0,240.6,200,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,71.6,3704.1,4000,3,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,83.3,66.9,200,1,1,0,LOW
+tramadol,Ultracet / Tramazac,75.0,420.2,400,1,1,0,HIGH
+alprazolam,Alprax / Restyl,73.9,5.5,4,3,0,0,HIGH
+alprazolam,Alprax / Restyl,57.1,3.1,4,3,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,87.3,315.0,200,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,85.9,4209.7,2400,2,0,0,HIGH
+tramadol,Ultracet / Tramazac,83.0,310.6,400,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,83.8,437.6,200,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,101.8,1834.3,2400,1,0,0,LOW
+diclofenac,Voveran / Dynapar,42.5,99.4,150,2,0,0,LOW
+diclofenac,Voveran / Dynapar,97.1,180.2,150,2,0,0,HIGH
+cetirizine,Cetzine / Okacet,75.3,9.5,10,1,0,1,MEDIUM
+diphenhydramine,Benadryl,47.5,416.8,300,1,0,0,HIGH
+alprazolam,Alprax / Restyl,79.1,2.6,4,2,1,1,HIGH
+cetirizine,Cetzine / Okacet,57.0,10.1,10,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,62.1,345.4,200,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,101.6,1483.2,2400,3,0,0,MEDIUM
+diphenhydramine,Benadryl,45.9,640.3,300,1,0,1,HIGH
+tramadol,Ultracet / Tramazac,52.9,137.7,400,1,0,1,LOW
+diphenhydramine,Benadryl,54.0,207.0,300,2,0,0,LOW
+alprazolam,Alprax / Restyl,42.7,7.9,4,1,0,1,HIGH
+diphenhydramine,Benadryl,82.6,98.6,300,1,0,0,LOW
+diphenhydramine,Benadryl,41.3,208.7,300,2,1,1,HIGH
+metformin,Glycomet / Glucophage,95.9,2615.8,2550,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,103.0,2382.9,4000,3,0,0,MEDIUM
+alprazolam,Alprax / Restyl,58.5,4.2,4,2,1,0,HIGH
+ibuprofen,Brufen / Combiflam,69.4,2087.3,2400,1,0,0,LOW
+aspirin,Ecosprin / Disprin,61.6,2943.2,4000,1,1,0,MEDIUM
+metformin,Glycomet / Glucophage,56.2,4589.5,2550,2,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,89.9,1604.9,4000,1,0,0,LOW
+metformin,Glycomet / Glucophage,66.4,2879.6,2550,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,60.9,447.8,200,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,64.4,1689.9,2400,1,1,0,MEDIUM
+ibuprofen,Brufen / Combiflam,42.5,2223.8,2400,1,1,0,MEDIUM
+diphenhydramine,Benadryl,66.0,478.6,300,1,0,0,HIGH
+metformin,Glycomet / Glucophage,82.3,3807.4,2550,3,0,0,HIGH
+metformin,Glycomet / Glucophage,56.3,5908.0,2550,3,1,0,HIGH
+diclofenac,Voveran / Dynapar,74.1,112.1,150,1,1,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,60.3,4522.7,4000,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,50.2,3870.1,2550,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,93.3,6434.2,4000,2,1,0,HIGH
+tramadol,Ultracet / Tramazac,75.2,573.5,400,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,91.8,245.5,150,2,1,0,HIGH
+metformin,Glycomet / Glucophage,83.5,1361.8,2550,1,1,0,LOW
+diclofenac,Voveran / Dynapar,49.3,80.3,150,1,1,0,LOW
+diphenhydramine,Benadryl,83.2,418.1,300,1,1,0,HIGH
+cetirizine,Cetzine / Okacet,60.3,5.6,10,3,1,0,HIGH
+diclofenac,Voveran / Dynapar,94.6,323.9,150,1,1,0,HIGH
+cetirizine,Cetzine / Okacet,51.6,11.9,10,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,64.9,230.3,200,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,60.2,781.5,2550,2,0,0,LOW
+aspirin,Ecosprin / Disprin,81.7,4993.4,4000,2,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,96.1,4995.7,4000,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,92.5,109.2,400,2,0,0,LOW
+ibuprofen,Brufen / Combiflam,67.3,1818.0,2400,1,1,0,MEDIUM
+aspirin,Ecosprin / Disprin,103.9,5116.0,4000,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,98.9,277.3,150,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,44.2,2980.1,4000,1,0,0,LOW
+metformin,Glycomet / Glucophage,52.9,1410.9,2550,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,62.2,2715.7,2400,1,1,0,HIGH
+diclofenac,Voveran / Dynapar,87.4,54.2,150,2,0,0,LOW
+cetirizine,Cetzine / Okacet,69.9,16.1,10,2,1,1,HIGH
+diclofenac,Voveran / Dynapar,60.2,236.7,150,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,57.7,248.4,200,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,63.6,5624.4,2550,2,0,0,HIGH
+metformin,Glycomet / Glucophage,65.1,2402.5,2550,2,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,53.5,4225.9,4000,1,1,0,HIGH
+aspirin,Ecosprin / Disprin,54.2,7397.7,4000,1,0,0,HIGH
+metformin,Glycomet / Glucophage,61.0,2847.7,2550,2,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,50.3,2141.2,4000,3,0,0,MEDIUM
+alprazolam,Alprax / Restyl,75.5,7.9,4,1,0,1,HIGH
+aceclofenac,Zerodol / Hifenac,56.4,198.4,200,1,1,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,89.6,211.5,200,3,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,50.7,7761.6,4000,3,0,0,HIGH
+metformin,Glycomet / Glucophage,88.9,836.2,2550,1,1,0,LOW
+cetirizine,Cetzine / Okacet,69.8,3.5,10,1,0,1,LOW
+aceclofenac,Zerodol / Hifenac,68.4,184.0,200,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,70.6,5521.5,2400,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,89.6,61.5,200,1,0,0,LOW
+aspirin,Ecosprin / Disprin,93.3,2752.9,4000,1,0,0,LOW
+metformin,Glycomet / Glucophage,41.7,2370.2,2550,1,1,0,MEDIUM
+metformin,Glycomet / Glucophage,78.9,2269.8,2550,1,0,0,LOW
+diphenhydramine,Benadryl,46.0,279.0,300,1,1,1,HIGH
+diphenhydramine,Benadryl,51.7,146.7,300,1,0,0,LOW
+diphenhydramine,Benadryl,92.2,295.3,300,2,0,0,MEDIUM
+diphenhydramine,Benadryl,67.5,84.8,300,2,1,0,LOW
+cetirizine,Cetzine / Okacet,90.8,6.8,10,2,1,0,MEDIUM
+diphenhydramine,Benadryl,96.6,702.3,300,1,0,0,HIGH
+alprazolam,Alprax / Restyl,68.3,3.5,4,1,1,0,MEDIUM
+aspirin,Ecosprin / Disprin,67.7,4636.3,4000,1,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,69.0,5549.3,4000,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,51.4,181.8,200,1,0,0,LOW
+alprazolam,Alprax / Restyl,84.8,8.8,4,2,0,1,HIGH
+cetirizine,Cetzine / Okacet,64.2,3.4,10,1,1,1,MEDIUM
+aspirin,Ecosprin / Disprin,67.5,6211.3,4000,2,0,0,HIGH
+diphenhydramine,Benadryl,102.7,718.3,300,1,1,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,64.3,7032.5,4000,2,0,0,HIGH
+tramadol,Ultracet / Tramazac,83.6,485.9,400,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,57.9,79.1,150,1,0,0,LOW
+cetirizine,Cetzine / Okacet,54.4,11.4,10,1,0,1,HIGH
+diphenhydramine,Benadryl,70.9,298.1,300,1,1,0,MEDIUM
+tramadol,Ultracet / Tramazac,85.4,518.7,400,3,0,0,HIGH
+cetirizine,Cetzine / Okacet,45.4,10.7,10,1,0,1,HIGH
+metformin,Glycomet / Glucophage,50.8,1175.5,2550,2,0,0,LOW
+alprazolam,Alprax / Restyl,104.3,1.9,4,1,0,0,LOW
+metformin,Glycomet / Glucophage,58.8,2955.7,2550,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,67.2,121.9,200,2,0,0,LOW
+cetirizine,Cetzine / Okacet,72.6,9.5,10,1,1,1,HIGH
+diclofenac,Voveran / Dynapar,66.0,319.5,150,1,1,0,HIGH
+diphenhydramine,Benadryl,77.7,150.3,300,2,0,0,LOW
+ibuprofen,Brufen / Combiflam,79.0,1654.3,2400,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,101.9,2626.9,2400,1,1,0,HIGH
+diclofenac,Voveran / Dynapar,69.8,269.7,150,3,0,0,HIGH
+aspirin,Ecosprin / Disprin,44.2,7133.9,4000,2,1,0,HIGH
+diclofenac,Voveran / Dynapar,103.2,135.5,150,2,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,70.0,259.4,200,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,96.0,6.2,4,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,86.5,473.1,400,2,0,1,HIGH
+diphenhydramine,Benadryl,86.6,167.1,300,1,1,0,LOW
+metformin,Glycomet / Glucophage,89.0,2361.0,2550,1,0,0,LOW
+alprazolam,Alprax / Restyl,53.7,5.4,4,1,0,1,HIGH
+aspirin,Ecosprin / Disprin,84.8,4142.6,4000,1,1,0,HIGH
+diclofenac,Voveran / Dynapar,73.9,285.4,150,1,1,0,HIGH
+diclofenac,Voveran / Dynapar,76.9,64.9,150,2,0,0,LOW
+diclofenac,Voveran / Dynapar,79.5,114.8,150,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,56.9,4602.9,4000,1,1,0,HIGH
+cetirizine,Cetzine / Okacet,81.9,10.6,10,2,0,1,HIGH
+tramadol,Ultracet / Tramazac,71.3,216.2,400,1,0,1,LOW
+aspirin,Ecosprin / Disprin,79.6,3626.6,4000,1,1,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,94.6,3029.8,4000,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,65.9,5346.4,4000,3,1,0,HIGH
+tramadol,Ultracet / Tramazac,96.7,332.9,400,1,1,1,HIGH
+aceclofenac,Zerodol / Hifenac,54.8,185.8,200,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,87.7,242.7,200,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,89.5,1367.7,2550,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,71.1,274.8,200,1,0,0,HIGH
+metformin,Glycomet / Glucophage,40.6,3093.0,2550,2,0,0,HIGH
+metformin,Glycomet / Glucophage,89.1,2443.4,2550,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,71.4,624.5,400,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,80.7,1267.5,4000,1,1,0,LOW
+alprazolam,Alprax / Restyl,72.2,1.4,4,3,0,0,LOW
+tramadol,Ultracet / Tramazac,93.5,361.0,400,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,84.5,2260.8,2400,1,1,0,MEDIUM
+diclofenac,Voveran / Dynapar,95.4,138.2,150,2,1,0,HIGH
+aspirin,Ecosprin / Disprin,54.9,4897.6,4000,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,93.9,9.8,10,1,1,1,HIGH
+diphenhydramine,Benadryl,63.0,220.0,300,2,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,59.2,3942.1,4000,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,80.1,102.8,200,1,0,0,LOW
+metformin,Glycomet / Glucophage,70.5,5129.9,2550,3,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,58.2,275.1,200,1,0,0,HIGH
+alprazolam,Alprax / Restyl,100.0,3.6,4,3,0,0,HIGH
+diclofenac,Voveran / Dynapar,78.3,161.9,150,1,1,0,HIGH
+aspirin,Ecosprin / Disprin,76.2,2961.5,4000,2,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,102.2,4.7,10,1,0,0,LOW
+cetirizine,Cetzine / Okacet,52.9,8.3,10,1,0,0,LOW
+alprazolam,Alprax / Restyl,91.9,3.5,4,1,0,1,MEDIUM
+tramadol,Ultracet / Tramazac,96.8,428.1,400,2,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,90.7,227.6,400,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,88.9,205.6,200,2,1,0,HIGH
+diclofenac,Voveran / Dynapar,82.3,247.1,150,2,0,0,HIGH
+diphenhydramine,Benadryl,97.8,292.4,300,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,95.6,7467.6,4000,2,1,0,HIGH
+metformin,Glycomet / Glucophage,100.1,2004.2,2550,2,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,46.6,85.5,150,1,1,0,LOW
+cetirizine,Cetzine / Okacet,96.6,8.1,10,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,90.2,53.3,200,2,0,0,LOW
+alprazolam,Alprax / Restyl,96.4,3.8,4,1,0,1,MEDIUM
+ibuprofen,Brufen / Combiflam,46.0,852.1,2400,1,0,0,LOW
+alprazolam,Alprax / Restyl,88.1,1.9,4,3,1,1,HIGH
+aspirin,Ecosprin / Disprin,73.1,3465.2,4000,1,1,0,MEDIUM
+cetirizine,Cetzine / Okacet,63.4,23.4,10,1,1,1,HIGH
+diphenhydramine,Benadryl,96.9,370.8,300,1,1,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,48.3,1373.8,4000,1,0,0,LOW
+aspirin,Ecosprin / Disprin,64.2,5826.2,4000,3,0,0,HIGH
+diclofenac,Voveran / Dynapar,63.7,120.7,150,1,0,0,LOW
+aspirin,Ecosprin / Disprin,80.4,3480.3,4000,1,1,0,MEDIUM
+diphenhydramine,Benadryl,43.0,142.9,300,1,0,1,LOW
+diphenhydramine,Benadryl,104.2,714.3,300,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,60.2,5624.6,4000,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,71.1,1678.2,2400,1,1,0,MEDIUM
+diclofenac,Voveran / Dynapar,54.7,258.1,150,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,87.5,268.0,150,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,89.4,8055.1,4000,2,1,0,HIGH
+diphenhydramine,Benadryl,81.1,382.9,300,1,1,1,HIGH
+cetirizine,Cetzine / Okacet,40.8,14.7,10,1,1,0,HIGH
+aspirin,Ecosprin / Disprin,75.5,3875.7,4000,1,1,0,MEDIUM
+aspirin,Ecosprin / Disprin,62.2,3092.7,4000,2,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,57.1,515.6,400,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,47.8,2182.2,2400,1,1,0,MEDIUM
+ibuprofen,Brufen / Combiflam,102.8,5267.6,2400,1,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,90.4,73.8,200,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,92.0,9359.1,4000,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,81.3,348.1,150,1,1,0,HIGH
+metformin,Glycomet / Glucophage,67.6,2241.6,2550,1,1,0,MEDIUM
+diphenhydramine,Benadryl,98.1,159.2,300,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,100.0,246.8,200,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,89.7,110.1,150,2,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,56.2,92.0,200,2,0,0,LOW
+metformin,Glycomet / Glucophage,101.4,2633.9,2550,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,74.1,4373.6,4000,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,69.5,3166.6,2550,2,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,64.8,7167.4,4000,1,0,0,HIGH
+alprazolam,Alprax / Restyl,89.3,9.6,4,3,1,1,HIGH
+alprazolam,Alprax / Restyl,94.4,4.1,4,2,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,61.4,260.1,400,1,1,1,MEDIUM
+alprazolam,Alprax / Restyl,54.4,9.6,4,1,0,0,HIGH
+metformin,Glycomet / Glucophage,73.7,4962.0,2550,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,77.4,4010.9,2400,2,0,0,HIGH
+diphenhydramine,Benadryl,86.7,333.7,300,1,0,0,MEDIUM
+diphenhydramine,Benadryl,83.5,324.3,300,1,1,0,HIGH
+alprazolam,Alprax / Restyl,95.2,1.6,4,1,1,1,MEDIUM
+aspirin,Ecosprin / Disprin,90.0,8977.5,4000,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,90.8,10.5,10,2,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,60.6,243.3,200,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,89.2,179.1,150,2,1,0,HIGH
+diclofenac,Voveran / Dynapar,102.4,288.5,150,2,0,0,HIGH
+tramadol,Ultracet / Tramazac,75.0,195.5,400,2,1,0,MEDIUM
+aspirin,Ecosprin / Disprin,49.5,3991.9,4000,1,1,0,MEDIUM
+aspirin,Ecosprin / Disprin,79.9,3329.8,4000,1,0,0,LOW
+aspirin,Ecosprin / Disprin,41.7,1538.7,4000,1,1,0,LOW
+diclofenac,Voveran / Dynapar,40.8,130.2,150,1,0,0,LOW
+metformin,Glycomet / Glucophage,52.5,4374.7,2550,2,1,0,HIGH
+aspirin,Ecosprin / Disprin,85.9,4693.3,4000,1,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,60.8,282.7,200,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,46.3,310.1,150,1,1,0,HIGH
+metformin,Glycomet / Glucophage,54.8,1170.5,2550,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,69.9,2050.9,4000,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,98.2,4541.8,4000,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,56.4,2220.4,2550,2,1,0,HIGH
+diphenhydramine,Benadryl,54.0,321.0,300,1,1,0,HIGH
+diphenhydramine,Benadryl,49.4,172.1,300,3,0,0,MEDIUM
+metformin,Glycomet / Glucophage,47.8,4753.0,2550,1,0,0,HIGH
+metformin,Glycomet / Glucophage,90.3,3024.1,2550,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,101.5,2952.3,2400,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,51.9,9.3,10,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,62.8,127.7,200,1,0,0,LOW
+metformin,Glycomet / Glucophage,44.0,1489.9,2550,3,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,61.2,4688.1,4000,2,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,81.4,109.8,200,2,1,0,MEDIUM
+metformin,Glycomet / Glucophage,64.3,908.2,2550,1,1,0,LOW
+alprazolam,Alprax / Restyl,42.0,1.1,4,2,0,1,LOW
+cetirizine,Cetzine / Okacet,84.4,6.0,10,2,1,0,MEDIUM
+alprazolam,Alprax / Restyl,100.4,2.3,4,2,0,1,MEDIUM
+diclofenac,Voveran / Dynapar,55.6,140.0,150,1,1,0,MEDIUM
+alprazolam,Alprax / Restyl,92.7,3.2,4,2,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,76.6,849.2,400,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,59.0,203.5,200,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,71.5,421.6,400,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,52.2,8450.2,4000,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,74.7,5898.4,4000,1,1,0,HIGH
+diphenhydramine,Benadryl,88.0,504.8,300,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,98.0,101.6,150,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,99.9,1494.5,4000,3,0,0,LOW
+cetirizine,Cetzine / Okacet,104.0,11.8,10,1,0,1,HIGH
+aspirin,Ecosprin / Disprin,97.3,8978.7,4000,1,1,0,HIGH
+aspirin,Ecosprin / Disprin,66.6,1024.5,4000,2,0,0,LOW
+metformin,Glycomet / Glucophage,40.7,1697.1,2550,2,0,0,LOW
+ibuprofen,Brufen / Combiflam,47.5,2521.3,2400,1,0,0,MEDIUM
+diphenhydramine,Benadryl,58.5,126.6,300,1,1,1,MEDIUM
+ibuprofen,Brufen / Combiflam,76.1,2183.0,2400,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,94.2,1442.7,4000,1,0,0,LOW
+diclofenac,Voveran / Dynapar,68.7,106.7,150,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,77.0,3276.6,4000,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,65.4,1367.4,4000,2,0,0,LOW
+alprazolam,Alprax / Restyl,41.6,4.8,4,1,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,47.2,5119.6,4000,1,1,0,HIGH
+cetirizine,Cetzine / Okacet,42.5,7.9,10,1,1,0,MEDIUM
+ibuprofen,Brufen / Combiflam,95.7,1697.5,2400,2,1,0,MEDIUM
+metformin,Glycomet / Glucophage,81.9,4520.2,2550,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,62.4,3371.1,4000,1,1,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,49.4,185.6,200,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,68.1,6911.3,4000,2,1,0,HIGH
+diclofenac,Voveran / Dynapar,94.6,184.1,150,1,0,0,MEDIUM
+diphenhydramine,Benadryl,70.1,423.5,300,1,0,1,HIGH
+aceclofenac,Zerodol / Hifenac,101.6,233.2,200,1,1,0,HIGH
+diphenhydramine,Benadryl,64.4,538.8,300,2,0,0,HIGH
+metformin,Glycomet / Glucophage,66.8,5800.0,2550,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,101.3,39.6,150,1,0,0,LOW
+metformin,Glycomet / Glucophage,90.0,1618.6,2550,1,0,0,LOW
+diclofenac,Voveran / Dynapar,89.6,319.5,150,2,1,0,HIGH
+ibuprofen,Brufen / Combiflam,91.2,723.5,2400,1,0,0,LOW
+cetirizine,Cetzine / Okacet,53.2,9.4,10,2,0,0,MEDIUM
+alprazolam,Alprax / Restyl,70.9,5.5,4,1,1,1,HIGH
+ibuprofen,Brufen / Combiflam,74.6,2212.2,2400,2,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,103.4,129.7,200,1,0,0,LOW
+diphenhydramine,Benadryl,71.0,326.6,300,3,0,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,103.1,3271.8,4000,2,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,80.6,208.0,150,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,86.2,3569.6,4000,1,1,0,MEDIUM
+diphenhydramine,Benadryl,104.5,553.6,300,3,0,1,HIGH
+diclofenac,Voveran / Dynapar,43.4,146.9,150,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,82.9,9.0,4,1,0,1,HIGH
+aceclofenac,Zerodol / Hifenac,98.8,405.2,200,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,95.5,407.5,400,2,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,45.4,4488.0,4000,2,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,92.7,3607.0,4000,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,90.6,172.8,200,2,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,77.9,185.7,150,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,43.7,799.7,2400,1,1,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,68.1,3767.9,4000,1,0,0,LOW
+alprazolam,Alprax / Restyl,93.1,4.2,4,1,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,68.8,3564.1,4000,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,85.5,177.9,200,2,0,0,MEDIUM
+diphenhydramine,Benadryl,81.3,328.4,300,1,0,1,HIGH
+aceclofenac,Zerodol / Hifenac,74.5,128.6,200,1,0,0,LOW
+cetirizine,Cetzine / Okacet,98.7,17.5,10,2,0,1,HIGH
+ibuprofen,Brufen / Combiflam,60.7,4933.9,2400,2,0,0,HIGH
+aspirin,Ecosprin / Disprin,87.3,3998.7,4000,1,1,0,MEDIUM
+cetirizine,Cetzine / Okacet,75.5,14.5,10,1,0,0,HIGH
+diphenhydramine,Benadryl,70.1,310.9,300,1,0,1,MEDIUM
+cetirizine,Cetzine / Okacet,64.8,9.2,10,2,0,1,HIGH
+metformin,Glycomet / Glucophage,101.5,2209.3,2550,1,0,0,LOW
+diphenhydramine,Benadryl,50.3,224.4,300,1,0,0,LOW
+diclofenac,Voveran / Dynapar,71.7,149.7,150,2,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,55.3,122.4,150,3,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,81.0,6.6,10,1,0,1,MEDIUM
+diclofenac,Voveran / Dynapar,64.0,132.7,150,1,1,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,99.2,221.4,200,2,0,0,HIGH
+metformin,Glycomet / Glucophage,91.6,6019.6,2550,1,1,0,HIGH
+metformin,Glycomet / Glucophage,79.6,1881.9,2550,1,1,0,MEDIUM
+diphenhydramine,Benadryl,88.8,545.9,300,3,1,0,HIGH
+ibuprofen,Brufen / Combiflam,69.2,1719.5,2400,1,1,0,MEDIUM
+alprazolam,Alprax / Restyl,56.0,4.0,4,1,1,0,HIGH
+alprazolam,Alprax / Restyl,104.0,8.8,4,1,1,0,HIGH
+aspirin,Ecosprin / Disprin,87.7,3744.1,4000,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,59.4,5171.4,4000,2,0,0,HIGH
+alprazolam,Alprax / Restyl,90.4,3.4,4,1,1,1,HIGH
+aspirin,Ecosprin / Disprin,69.6,6338.5,4000,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,43.4,3411.8,2400,1,0,0,HIGH
+diphenhydramine,Benadryl,82.0,146.2,300,2,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,97.4,1134.1,4000,3,0,0,LOW
+ibuprofen,Brufen / Combiflam,74.0,2284.0,2400,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,72.0,2555.1,2400,2,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,92.9,2171.9,2400,1,0,0,LOW
+tramadol,Ultracet / Tramazac,41.6,254.3,400,1,0,1,LOW
+diclofenac,Voveran / Dynapar,72.5,66.6,150,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,83.5,5223.0,4000,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,40.5,2.7,4,1,0,1,MEDIUM
+metformin,Glycomet / Glucophage,58.3,1488.6,2550,2,0,0,LOW
+aceclofenac,Zerodol / Hifenac,61.3,81.2,200,1,1,0,LOW
+tramadol,Ultracet / Tramazac,90.1,149.1,400,2,1,1,MEDIUM
+metformin,Glycomet / Glucophage,87.8,3836.1,2550,2,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,82.1,1551.5,4000,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,93.9,188.1,200,2,0,0,MEDIUM
+diphenhydramine,Benadryl,79.1,315.5,300,2,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,80.1,1873.6,2400,3,1,0,HIGH
+aspirin,Ecosprin / Disprin,68.9,4939.5,4000,1,0,0,MEDIUM
+diphenhydramine,Benadryl,88.2,290.8,300,2,1,1,HIGH
+aspirin,Ecosprin / Disprin,69.7,3237.4,4000,3,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,97.2,5553.4,4000,1,1,0,HIGH
+metformin,Glycomet / Glucophage,85.2,1055.4,2550,2,0,0,LOW
+ibuprofen,Brufen / Combiflam,65.8,2098.8,2400,1,1,0,MEDIUM
+metformin,Glycomet / Glucophage,98.3,5760.6,2550,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,41.6,4800.3,4000,2,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,96.8,4119.1,4000,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,58.6,8782.5,4000,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,87.2,9.9,10,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,89.9,22.7,10,1,0,0,HIGH
+metformin,Glycomet / Glucophage,56.5,3112.6,2550,2,1,0,HIGH
+diclofenac,Voveran / Dynapar,97.8,68.4,150,1,0,0,LOW
+diclofenac,Voveran / Dynapar,95.3,324.5,150,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,104.4,2550.3,2400,3,0,0,HIGH
+diclofenac,Voveran / Dynapar,88.1,175.1,150,2,1,0,HIGH
+tramadol,Ultracet / Tramazac,100.9,471.8,400,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,81.6,104.4,200,2,1,0,MEDIUM
+tramadol,Ultracet / Tramazac,92.0,486.9,400,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,81.5,373.8,400,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,44.4,5609.2,2400,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,62.3,3913.9,4000,2,0,0,MEDIUM
+alprazolam,Alprax / Restyl,103.5,4.0,4,2,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,67.5,5620.8,2400,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,102.6,2821.7,4000,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,69.6,1678.6,2400,1,0,0,LOW
+alprazolam,Alprax / Restyl,54.1,5.6,4,2,1,0,HIGH
+tramadol,Ultracet / Tramazac,51.8,869.4,400,2,0,0,HIGH
+tramadol,Ultracet / Tramazac,71.9,389.8,400,2,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,52.9,5146.4,2400,3,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,59.6,4790.3,4000,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,46.6,5614.1,2400,1,0,0,HIGH
+diphenhydramine,Benadryl,41.3,169.5,300,1,0,0,LOW
+diphenhydramine,Benadryl,44.4,360.7,300,1,1,0,HIGH
+diclofenac,Voveran / Dynapar,47.9,162.4,150,2,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,57.1,467.2,400,1,0,1,HIGH
+aspirin,Ecosprin / Disprin,48.7,2683.5,4000,1,0,0,LOW
+metformin,Glycomet / Glucophage,74.5,1101.6,2550,2,1,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,83.2,291.3,200,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,49.5,782.8,2400,1,1,0,LOW
+ibuprofen,Brufen / Combiflam,76.8,2769.2,2400,3,1,0,HIGH
+diphenhydramine,Benadryl,43.9,152.7,300,1,0,1,LOW
+alprazolam,Alprax / Restyl,79.4,5.6,4,3,0,0,HIGH
+diclofenac,Voveran / Dynapar,55.7,201.8,150,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,85.8,2787.5,2400,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,59.7,9.9,10,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,85.2,5134.6,2550,1,0,0,HIGH
+alprazolam,Alprax / Restyl,103.4,5.3,4,1,0,1,HIGH
+tramadol,Ultracet / Tramazac,54.8,322.4,400,1,0,0,LOW
+tramadol,Ultracet / Tramazac,83.9,166.8,400,2,1,1,MEDIUM
+aspirin,Ecosprin / Disprin,52.3,2646.4,4000,2,0,0,LOW
+diclofenac,Voveran / Dynapar,47.6,231.2,150,2,1,0,HIGH
+diclofenac,Voveran / Dynapar,97.7,256.0,150,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,62.2,355.2,400,2,1,1,HIGH
+aceclofenac,Zerodol / Hifenac,92.8,465.1,200,1,0,0,HIGH
+metformin,Glycomet / Glucophage,67.3,3169.2,2550,1,0,0,MEDIUM
+diphenhydramine,Benadryl,60.4,100.2,300,1,0,1,LOW
+tramadol,Ultracet / Tramazac,57.4,288.1,400,1,0,1,MEDIUM
+ibuprofen,Brufen / Combiflam,61.9,1499.1,2400,1,0,0,LOW
+aspirin,Ecosprin / Disprin,100.3,5144.7,4000,1,0,0,MEDIUM
+diphenhydramine,Benadryl,53.2,409.2,300,2,1,0,HIGH
+ibuprofen,Brufen / Combiflam,46.2,1817.4,2400,2,1,0,HIGH
+aspirin,Ecosprin / Disprin,47.0,7683.1,4000,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,46.5,352.9,200,2,1,0,HIGH
+diphenhydramine,Benadryl,41.5,282.0,300,2,0,1,HIGH
+alprazolam,Alprax / Restyl,73.0,1.9,4,2,0,0,LOW
+diphenhydramine,Benadryl,50.9,283.5,300,1,0,1,MEDIUM
+metformin,Glycomet / Glucophage,97.1,4850.5,2550,2,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,65.3,7278.8,4000,1,0,0,HIGH
+diphenhydramine,Benadryl,56.6,300.9,300,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,78.9,476.0,400,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,46.0,131.9,150,1,0,0,LOW
+diphenhydramine,Benadryl,58.1,484.6,300,1,1,0,HIGH
+metformin,Glycomet / Glucophage,82.6,1837.4,2550,1,0,0,LOW
+diphenhydramine,Benadryl,98.2,444.8,300,1,1,1,HIGH
+diclofenac,Voveran / Dynapar,74.7,107.6,150,1,1,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,91.1,89.1,200,1,1,0,LOW
+diphenhydramine,Benadryl,48.8,423.2,300,2,0,1,HIGH
+aceclofenac,Zerodol / Hifenac,69.6,289.0,200,2,0,0,HIGH
+diphenhydramine,Benadryl,48.8,319.9,300,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,102.5,7.8,4,2,0,1,HIGH
+diphenhydramine,Benadryl,50.8,229.4,300,1,0,1,MEDIUM
+metformin,Glycomet / Glucophage,98.8,2490.9,2550,1,0,0,MEDIUM
+diphenhydramine,Benadryl,90.4,579.9,300,1,1,1,HIGH
+diclofenac,Voveran / Dynapar,41.1,154.7,150,2,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,70.1,468.1,200,3,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,62.8,3182.5,4000,1,0,0,LOW
+tramadol,Ultracet / Tramazac,75.9,109.7,400,1,0,0,LOW
+diclofenac,Voveran / Dynapar,40.7,46.6,150,1,0,0,LOW
+tramadol,Ultracet / Tramazac,64.1,396.1,400,2,0,1,HIGH
+tramadol,Ultracet / Tramazac,78.1,701.6,400,1,1,0,HIGH
+metformin,Glycomet / Glucophage,72.9,2345.5,2550,2,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,49.4,3746.3,4000,1,0,0,LOW
+aspirin,Ecosprin / Disprin,40.8,1319.1,4000,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,40.0,239.0,200,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,100.1,133.7,150,2,1,0,HIGH
+alprazolam,Alprax / Restyl,102.1,9.1,4,1,0,0,HIGH
+metformin,Glycomet / Glucophage,73.8,1064.3,2550,2,0,0,LOW
+aspirin,Ecosprin / Disprin,61.3,4218.2,4000,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,46.9,1355.1,4000,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,85.3,4118.0,2400,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,80.5,122.9,150,1,1,0,MEDIUM
+diclofenac,Voveran / Dynapar,66.9,148.5,150,1,1,0,MEDIUM
+alprazolam,Alprax / Restyl,100.3,2.0,4,1,0,1,LOW
+diclofenac,Voveran / Dynapar,78.9,90.9,150,2,0,0,LOW
+tramadol,Ultracet / Tramazac,67.9,865.9,400,2,1,1,HIGH
+diclofenac,Voveran / Dynapar,42.1,305.1,150,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,50.7,1743.4,4000,3,0,0,LOW
+aceclofenac,Zerodol / Hifenac,91.3,236.3,200,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,44.7,365.6,400,1,1,0,MEDIUM
+alprazolam,Alprax / Restyl,79.4,8.9,4,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,59.9,256.8,400,2,1,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,55.6,270.1,200,2,0,0,HIGH
+alprazolam,Alprax / Restyl,48.2,3.9,4,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,100.4,2692.7,2400,3,0,0,HIGH
+alprazolam,Alprax / Restyl,82.7,1.9,4,1,1,1,MEDIUM
+diclofenac,Voveran / Dynapar,92.8,185.5,150,1,1,0,HIGH
+diphenhydramine,Benadryl,82.8,247.5,300,1,1,0,MEDIUM
+diphenhydramine,Benadryl,46.1,232.6,300,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,86.9,396.0,200,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,40.2,5.4,10,1,0,0,LOW
+tramadol,Ultracet / Tramazac,57.8,773.3,400,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,69.6,4293.5,4000,1,0,0,MEDIUM
+diphenhydramine,Benadryl,78.3,265.3,300,3,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,100.0,312.4,200,2,1,0,HIGH
+metformin,Glycomet / Glucophage,56.5,2720.8,2550,1,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,102.3,8753.8,4000,3,0,0,HIGH
+aspirin,Ecosprin / Disprin,90.0,7685.6,4000,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,95.6,1932.9,2400,1,0,0,LOW
+diphenhydramine,Benadryl,45.2,191.4,300,3,0,1,HIGH
+aspirin,Ecosprin / Disprin,83.7,1997.4,4000,1,1,0,LOW
+aspirin,Ecosprin / Disprin,60.1,2301.6,4000,2,1,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,102.0,4641.7,4000,3,0,0,HIGH
+alprazolam,Alprax / Restyl,61.9,7.5,4,1,0,1,HIGH
+ibuprofen,Brufen / Combiflam,63.2,5230.9,2400,3,0,0,HIGH
+metformin,Glycomet / Glucophage,92.3,1851.3,2550,1,0,0,LOW
+tramadol,Ultracet / Tramazac,52.6,462.1,400,2,1,0,HIGH
+tramadol,Ultracet / Tramazac,90.4,370.1,400,2,0,1,HIGH
+aceclofenac,Zerodol / Hifenac,94.2,232.9,200,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,98.5,54.4,200,3,1,0,MEDIUM
+cetirizine,Cetzine / Okacet,67.0,7.5,10,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,78.5,2582.2,2400,1,1,0,HIGH
+cetirizine,Cetzine / Okacet,56.0,5.7,10,1,0,0,LOW
+diclofenac,Voveran / Dynapar,85.2,187.5,150,3,1,0,HIGH
+cetirizine,Cetzine / Okacet,44.9,9.8,10,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,79.2,400.6,400,2,0,1,HIGH
+metformin,Glycomet / Glucophage,53.8,4016.8,2550,2,1,0,HIGH
+ibuprofen,Brufen / Combiflam,92.8,2604.4,2400,3,0,0,HIGH
+ibuprofen,Brufen / Combiflam,98.2,2102.1,2400,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,48.9,4913.7,4000,1,1,0,HIGH
+diphenhydramine,Benadryl,75.2,122.6,300,1,0,0,LOW
+metformin,Glycomet / Glucophage,85.5,4580.2,2550,2,0,0,HIGH
+tramadol,Ultracet / Tramazac,55.5,903.0,400,2,1,1,HIGH
+tramadol,Ultracet / Tramazac,55.5,681.1,400,1,0,0,HIGH
+diphenhydramine,Benadryl,99.2,126.8,300,2,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,103.6,1973.3,4000,1,1,0,LOW
+metformin,Glycomet / Glucophage,47.8,1664.2,2550,2,0,0,LOW
+diphenhydramine,Benadryl,48.6,574.5,300,1,0,0,HIGH
+diphenhydramine,Benadryl,47.0,112.1,300,2,0,0,LOW
+tramadol,Ultracet / Tramazac,84.2,206.4,400,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,71.8,206.1,200,1,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,88.6,3758.0,4000,1,0,0,LOW
+diphenhydramine,Benadryl,90.0,347.2,300,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,94.6,3860.6,4000,3,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,81.9,377.8,200,3,0,0,HIGH
+cetirizine,Cetzine / Okacet,73.9,9.7,10,2,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,55.7,5097.2,2400,3,1,0,HIGH
+metformin,Glycomet / Glucophage,91.9,4657.9,2550,1,1,0,HIGH
+cetirizine,Cetzine / Okacet,90.0,10.2,10,1,0,1,MEDIUM
+diphenhydramine,Benadryl,56.3,593.1,300,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,64.7,2897.3,2400,1,1,0,HIGH
+tramadol,Ultracet / Tramazac,61.7,154.6,400,1,1,1,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,53.3,5371.1,4000,3,0,0,HIGH
+diclofenac,Voveran / Dynapar,54.3,56.8,150,3,0,0,LOW
+aspirin,Ecosprin / Disprin,81.8,3135.5,4000,2,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,91.4,2288.5,4000,1,0,0,LOW
+diclofenac,Voveran / Dynapar,82.7,100.1,150,2,1,0,MEDIUM
+ibuprofen,Brufen / Combiflam,45.8,2929.6,2400,2,1,0,HIGH
+alprazolam,Alprax / Restyl,76.2,9.5,4,1,0,1,HIGH
+diclofenac,Voveran / Dynapar,55.2,41.6,150,1,0,0,LOW
+alprazolam,Alprax / Restyl,54.7,1.3,4,1,1,0,LOW
+diphenhydramine,Benadryl,50.0,86.4,300,1,0,1,LOW
+diphenhydramine,Benadryl,47.1,212.6,300,1,0,1,MEDIUM
+tramadol,Ultracet / Tramazac,86.4,914.8,400,2,1,0,HIGH
+alprazolam,Alprax / Restyl,50.2,4.3,4,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,60.5,2455.1,4000,1,0,0,LOW
+tramadol,Ultracet / Tramazac,70.2,121.8,400,3,0,0,LOW
+ibuprofen,Brufen / Combiflam,76.4,1168.2,2400,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,91.9,447.7,200,2,0,0,HIGH
+tramadol,Ultracet / Tramazac,45.4,623.1,400,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,49.1,144.8,200,2,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,45.2,415.9,400,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,96.1,5792.1,4000,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,84.7,4225.0,2400,2,0,0,HIGH
+metformin,Glycomet / Glucophage,41.7,866.7,2550,2,0,0,LOW
+aspirin,Ecosprin / Disprin,88.9,8746.2,4000,2,0,0,HIGH
+aspirin,Ecosprin / Disprin,71.9,3559.5,4000,1,1,0,MEDIUM
+cetirizine,Cetzine / Okacet,64.7,12.9,10,1,0,0,MEDIUM
+diphenhydramine,Benadryl,62.4,554.4,300,1,0,1,HIGH
+diphenhydramine,Benadryl,49.7,488.0,300,1,0,1,HIGH
+metformin,Glycomet / Glucophage,64.4,701.6,2550,1,0,0,LOW
+metformin,Glycomet / Glucophage,95.6,1491.6,2550,2,1,0,MEDIUM
+tramadol,Ultracet / Tramazac,52.0,115.5,400,2,0,0,LOW
+tramadol,Ultracet / Tramazac,99.5,838.4,400,1,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,73.5,95.4,200,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,49.2,5010.3,2400,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,66.5,6954.3,4000,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,68.0,493.9,400,2,1,1,HIGH
+diphenhydramine,Benadryl,50.2,245.3,300,1,1,0,MEDIUM
+cetirizine,Cetzine / Okacet,62.1,23.5,10,1,0,1,HIGH
+diphenhydramine,Benadryl,91.5,706.3,300,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,63.9,2532.9,2400,1,1,0,HIGH
+alprazolam,Alprax / Restyl,79.7,4.5,4,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,53.3,75.9,200,2,0,0,LOW
+cetirizine,Cetzine / Okacet,97.4,3.2,10,1,0,0,LOW
+alprazolam,Alprax / Restyl,86.9,2.9,4,1,0,0,LOW
+alprazolam,Alprax / Restyl,54.1,3.9,4,2,0,0,MEDIUM
+metformin,Glycomet / Glucophage,89.5,1397.4,2550,1,0,0,LOW
+diphenhydramine,Benadryl,90.6,204.7,300,1,0,0,LOW
+metformin,Glycomet / Glucophage,46.9,3584.8,2550,1,0,0,HIGH
+diphenhydramine,Benadryl,61.7,627.4,300,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,97.3,4051.1,4000,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,79.2,7955.2,4000,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,55.0,113.6,200,2,0,0,LOW
+diclofenac,Voveran / Dynapar,93.0,51.7,150,1,0,0,LOW
+cetirizine,Cetzine / Okacet,62.0,13.0,10,2,0,0,HIGH
+diphenhydramine,Benadryl,101.1,300.9,300,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,73.8,1230.4,4000,3,1,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,73.8,1487.6,4000,2,1,0,MEDIUM
+diphenhydramine,Benadryl,50.0,157.0,300,3,1,1,HIGH
+cetirizine,Cetzine / Okacet,63.1,14.7,10,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,81.9,376.9,400,1,1,1,HIGH
+aspirin,Ecosprin / Disprin,98.3,1011.9,4000,1,0,0,LOW
+tramadol,Ultracet / Tramazac,87.9,600.7,400,1,0,1,HIGH
+cetirizine,Cetzine / Okacet,69.3,11.0,10,3,0,1,HIGH
+aspirin,Ecosprin / Disprin,58.6,3464.6,4000,1,0,0,LOW
+metformin,Glycomet / Glucophage,85.9,5441.6,2550,2,1,0,HIGH
+aspirin,Ecosprin / Disprin,94.0,8441.8,4000,2,1,0,HIGH
+alprazolam,Alprax / Restyl,45.8,8.6,4,1,1,1,HIGH
+cetirizine,Cetzine / Okacet,76.7,22.7,10,2,1,1,HIGH
+diclofenac,Voveran / Dynapar,97.9,47.3,150,1,0,0,LOW
+diphenhydramine,Benadryl,66.3,517.5,300,1,0,1,HIGH
+ibuprofen,Brufen / Combiflam,69.7,1201.5,2400,2,0,0,LOW
+aceclofenac,Zerodol / Hifenac,73.8,224.3,200,2,1,0,HIGH
+tramadol,Ultracet / Tramazac,49.0,462.1,400,2,1,0,HIGH
+ibuprofen,Brufen / Combiflam,103.8,1899.2,2400,1,1,0,MEDIUM
+diclofenac,Voveran / Dynapar,66.4,214.1,150,1,1,0,HIGH
+diphenhydramine,Benadryl,77.2,137.0,300,1,0,0,LOW
+diclofenac,Voveran / Dynapar,89.8,110.2,150,1,0,0,LOW
+aspirin,Ecosprin / Disprin,65.9,8565.5,4000,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,94.1,5044.5,4000,2,0,0,HIGH
+diphenhydramine,Benadryl,99.0,374.8,300,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,61.8,2120.8,2550,1,0,0,LOW
+aspirin,Ecosprin / Disprin,45.2,2511.7,4000,1,1,0,MEDIUM
+tramadol,Ultracet / Tramazac,52.7,239.8,400,1,0,0,LOW
+aspirin,Ecosprin / Disprin,41.1,2188.6,4000,1,1,0,LOW
+diclofenac,Voveran / Dynapar,87.2,106.2,150,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,88.5,2649.4,2400,3,1,0,HIGH
+metformin,Glycomet / Glucophage,85.5,2957.9,2550,3,0,0,HIGH
+aspirin,Ecosprin / Disprin,44.4,1468.6,4000,3,0,0,LOW
+diclofenac,Voveran / Dynapar,53.2,119.9,150,1,0,0,LOW
+diclofenac,Voveran / Dynapar,84.1,44.6,150,2,0,0,LOW
+tramadol,Ultracet / Tramazac,103.7,417.0,400,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,59.3,942.3,400,1,0,1,HIGH
+tramadol,Ultracet / Tramazac,42.8,296.2,400,1,0,1,MEDIUM
+ibuprofen,Brufen / Combiflam,65.9,5500.2,2400,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,99.5,177.8,150,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,46.7,54.9,150,1,0,0,LOW
+alprazolam,Alprax / Restyl,91.0,2.6,4,2,0,0,LOW
+tramadol,Ultracet / Tramazac,51.5,263.6,400,1,0,0,LOW
+alprazolam,Alprax / Restyl,91.1,7.0,4,3,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,66.2,3251.7,4000,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,64.4,1344.7,4000,2,0,0,LOW
+diclofenac,Voveran / Dynapar,45.6,180.1,150,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,84.6,3223.4,2400,2,0,0,HIGH
+metformin,Glycomet / Glucophage,49.0,1506.3,2550,1,0,0,LOW
+aspirin,Ecosprin / Disprin,55.3,2496.2,4000,3,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,95.3,2916.1,4000,2,0,0,MEDIUM
+metformin,Glycomet / Glucophage,86.6,3156.7,2550,2,0,0,HIGH
+metformin,Glycomet / Glucophage,73.3,2836.7,2550,2,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,85.2,5856.4,4000,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,75.1,186.6,200,1,1,0,MEDIUM
+metformin,Glycomet / Glucophage,44.1,4651.7,2550,1,0,0,HIGH
+metformin,Glycomet / Glucophage,77.3,1305.3,2550,1,0,0,LOW
+alprazolam,Alprax / Restyl,104.6,6.5,4,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,64.0,240.9,200,2,0,0,HIGH
+metformin,Glycomet / Glucophage,61.6,1336.2,2550,1,0,0,LOW
+cetirizine,Cetzine / Okacet,95.4,9.3,10,1,0,1,MEDIUM
+metformin,Glycomet / Glucophage,59.1,3599.9,2550,2,1,0,HIGH
+diphenhydramine,Benadryl,94.0,564.8,300,3,0,1,HIGH
+ibuprofen,Brufen / Combiflam,84.5,5107.5,2400,3,0,0,HIGH
+cetirizine,Cetzine / Okacet,65.3,8.3,10,2,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,46.6,13.8,10,1,0,0,HIGH
+alprazolam,Alprax / Restyl,73.7,3.3,4,2,1,0,HIGH
+aspirin,Ecosprin / Disprin,93.6,1538.1,4000,2,1,0,MEDIUM
+metformin,Glycomet / Glucophage,44.8,1911.1,2550,1,0,0,LOW
+cetirizine,Cetzine / Okacet,77.8,4.1,10,1,0,1,LOW
+ibuprofen,Brufen / Combiflam,61.2,2164.4,2400,2,0,0,MEDIUM
+diphenhydramine,Benadryl,70.9,319.4,300,1,0,1,HIGH
+metformin,Glycomet / Glucophage,57.3,1932.8,2550,1,1,0,MEDIUM
+ibuprofen,Brufen / Combiflam,42.3,1109.6,2400,2,0,0,LOW
+tramadol,Ultracet / Tramazac,43.9,364.5,400,1,0,0,LOW
+tramadol,Ultracet / Tramazac,95.7,369.4,400,1,1,0,MEDIUM
+diphenhydramine,Benadryl,43.8,348.4,300,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,72.0,315.7,150,1,0,0,HIGH
+metformin,Glycomet / Glucophage,67.4,5502.6,2550,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,102.3,4949.5,4000,3,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,97.4,1102.9,4000,1,1,0,LOW
+ibuprofen,Brufen / Combiflam,102.3,788.8,2400,2,1,0,LOW
+ibuprofen,Brufen / Combiflam,53.5,4451.6,2400,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,84.3,277.9,150,1,0,0,HIGH
+alprazolam,Alprax / Restyl,49.4,4.5,4,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,81.8,6710.3,4000,3,0,0,HIGH
+cetirizine,Cetzine / Okacet,58.7,8.2,10,2,1,1,HIGH
+diclofenac,Voveran / Dynapar,52.4,213.5,150,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,43.8,2892.8,2400,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,70.1,719.1,400,2,0,1,HIGH
+diclofenac,Voveran / Dynapar,98.5,147.8,150,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,64.6,244.6,150,1,1,0,HIGH
+alprazolam,Alprax / Restyl,64.9,2.6,4,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,82.0,2491.9,2400,2,0,0,MEDIUM
+metformin,Glycomet / Glucophage,82.6,3144.4,2550,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,99.1,965.1,2550,2,1,0,MEDIUM
+metformin,Glycomet / Glucophage,44.9,1101.4,2550,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,91.3,214.1,200,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,87.9,3.8,4,1,0,1,MEDIUM
+aspirin,Ecosprin / Disprin,77.5,3287.4,4000,1,0,0,LOW
+metformin,Glycomet / Glucophage,68.5,923.3,2550,1,0,0,LOW
+metformin,Glycomet / Glucophage,70.5,2688.0,2550,2,1,0,HIGH
+diclofenac,Voveran / Dynapar,77.7,87.7,150,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,48.8,1124.6,2400,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,57.2,4386.3,4000,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,68.5,2882.5,2550,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,81.4,97.3,200,1,0,0,LOW
+aspirin,Ecosprin / Disprin,55.4,7651.4,4000,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,94.3,3.5,10,1,0,0,LOW
+metformin,Glycomet / Glucophage,88.7,2285.0,2550,2,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,43.7,243.1,200,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,46.0,3.3,4,2,0,1,HIGH
+alprazolam,Alprax / Restyl,66.7,5.6,4,2,0,1,HIGH
+ibuprofen,Brufen / Combiflam,48.4,2177.2,2400,1,0,0,LOW
+tramadol,Ultracet / Tramazac,89.4,788.1,400,1,0,1,HIGH
+diphenhydramine,Benadryl,61.9,533.7,300,2,1,1,HIGH
+aspirin,Ecosprin / Disprin,51.4,3475.4,4000,2,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,95.9,14.1,10,1,0,0,HIGH
+metformin,Glycomet / Glucophage,52.6,3182.1,2550,2,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,92.3,1515.1,4000,2,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,90.5,1549.3,4000,1,0,0,LOW
+cetirizine,Cetzine / Okacet,75.1,4.8,10,1,0,0,LOW
+diclofenac,Voveran / Dynapar,41.7,183.4,150,2,0,0,HIGH
+tramadol,Ultracet / Tramazac,72.2,532.1,400,2,0,0,HIGH
+metformin,Glycomet / Glucophage,41.5,4031.0,2550,3,0,0,HIGH
+cetirizine,Cetzine / Okacet,57.0,20.4,10,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,56.2,4401.2,4000,3,0,0,HIGH
+alprazolam,Alprax / Restyl,64.0,3.9,4,1,1,1,HIGH
+aspirin,Ecosprin / Disprin,67.6,1414.0,4000,1,1,0,LOW
+alprazolam,Alprax / Restyl,68.2,8.5,4,1,0,0,HIGH
+diphenhydramine,Benadryl,76.0,93.1,300,1,0,1,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,73.6,2949.6,4000,1,1,0,MEDIUM
+ibuprofen,Brufen / Combiflam,103.3,1614.2,2400,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,70.0,3564.3,4000,1,0,0,LOW
+aspirin,Ecosprin / Disprin,72.0,1478.8,4000,1,0,0,LOW
+diclofenac,Voveran / Dynapar,62.7,265.4,150,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,53.3,2347.0,4000,2,0,0,LOW
+alprazolam,Alprax / Restyl,99.9,3.0,4,1,0,0,LOW
+diclofenac,Voveran / Dynapar,85.5,130.9,150,1,0,0,LOW
+cetirizine,Cetzine / Okacet,80.7,8.9,10,1,0,1,MEDIUM
+aspirin,Ecosprin / Disprin,42.4,6115.9,4000,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,77.3,4481.6,4000,2,0,0,HIGH
+metformin,Glycomet / Glucophage,79.6,5092.6,2550,2,1,0,HIGH
+diphenhydramine,Benadryl,90.9,170.3,300,1,0,0,LOW
+diphenhydramine,Benadryl,64.8,292.2,300,3,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,71.5,3827.3,4000,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,83.5,919.9,400,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,50.7,2033.9,4000,1,0,0,LOW
+alprazolam,Alprax / Restyl,93.3,2.3,4,2,0,0,LOW
+aspirin,Ecosprin / Disprin,46.2,3234.1,4000,1,0,0,LOW
+metformin,Glycomet / Glucophage,77.2,3073.1,2550,3,1,0,HIGH
+ibuprofen,Brufen / Combiflam,103.4,4494.6,2400,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,42.0,355.0,400,2,0,1,HIGH
+ibuprofen,Brufen / Combiflam,69.3,1867.5,2400,1,0,0,LOW
+tramadol,Ultracet / Tramazac,64.3,323.8,400,1,0,0,LOW
+alprazolam,Alprax / Restyl,83.3,5.9,4,1,0,1,HIGH
+ibuprofen,Brufen / Combiflam,100.7,2531.7,2400,2,0,0,MEDIUM
+diphenhydramine,Benadryl,76.4,635.2,300,3,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,57.4,2413.2,4000,2,0,0,LOW
+cetirizine,Cetzine / Okacet,67.8,10.8,10,1,1,0,HIGH
+tramadol,Ultracet / Tramazac,54.6,399.2,400,1,1,0,MEDIUM
+diphenhydramine,Benadryl,51.8,694.8,300,2,1,1,HIGH
+tramadol,Ultracet / Tramazac,56.2,439.4,400,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,76.5,137.3,150,1,0,0,LOW
+diphenhydramine,Benadryl,57.9,173.4,300,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,79.9,182.7,200,1,1,0,MEDIUM
+tramadol,Ultracet / Tramazac,68.9,238.2,400,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,78.1,4002.8,2400,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,86.5,63.0,200,1,1,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,99.7,6866.8,4000,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,88.8,3849.0,4000,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,85.3,82.8,200,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,90.2,4496.6,2400,2,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,96.3,2108.1,4000,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,91.2,5538.7,2400,1,0,0,HIGH
+diphenhydramine,Benadryl,80.1,463.1,300,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,64.8,483.2,400,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,47.2,2472.9,4000,2,1,0,MEDIUM
+cetirizine,Cetzine / Okacet,56.0,8.1,10,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,54.8,4614.2,4000,1,0,0,MEDIUM
+diphenhydramine,Benadryl,103.4,269.7,300,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,41.6,4332.9,4000,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,43.1,187.4,150,2,0,0,HIGH
+tramadol,Ultracet / Tramazac,79.9,408.0,400,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,60.5,7060.5,4000,2,0,0,HIGH
+aspirin,Ecosprin / Disprin,89.9,7349.3,4000,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,56.8,14.1,10,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,47.0,2518.3,4000,1,1,0,MEDIUM
+diphenhydramine,Benadryl,50.4,278.5,300,1,1,0,MEDIUM
+alprazolam,Alprax / Restyl,60.2,1.3,4,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,46.0,2861.3,2400,1,0,0,MEDIUM
+diphenhydramine,Benadryl,104.6,76.1,300,1,0,1,LOW
+alprazolam,Alprax / Restyl,104.5,5.8,4,2,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,100.5,3650.5,4000,2,0,0,MEDIUM
+diphenhydramine,Benadryl,44.9,396.3,300,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,54.8,17.0,10,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,64.0,61.3,150,2,0,0,LOW
+aceclofenac,Zerodol / Hifenac,72.7,200.2,200,1,0,0,MEDIUM
+diphenhydramine,Benadryl,56.5,537.8,300,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,49.1,2938.8,2400,2,0,0,HIGH
+alprazolam,Alprax / Restyl,84.3,4.7,4,3,0,1,HIGH
+aspirin,Ecosprin / Disprin,81.9,2628.4,4000,2,0,0,LOW
+diphenhydramine,Benadryl,84.5,222.5,300,2,0,0,MEDIUM
+metformin,Glycomet / Glucophage,91.0,3954.1,2550,2,0,0,HIGH
+metformin,Glycomet / Glucophage,104.6,2135.2,2550,1,1,0,MEDIUM
+cetirizine,Cetzine / Okacet,95.1,22.4,10,2,0,0,HIGH
+diphenhydramine,Benadryl,68.6,318.2,300,1,0,1,HIGH
+cetirizine,Cetzine / Okacet,57.0,15.0,10,2,0,0,HIGH
+metformin,Glycomet / Glucophage,54.1,3258.3,2550,2,1,0,HIGH
+cetirizine,Cetzine / Okacet,55.7,17.8,10,1,0,0,HIGH
+diphenhydramine,Benadryl,92.3,578.5,300,2,1,0,HIGH
+metformin,Glycomet / Glucophage,44.0,2157.1,2550,2,0,0,MEDIUM
+alprazolam,Alprax / Restyl,84.3,8.7,4,3,0,0,HIGH
+aspirin,Ecosprin / Disprin,51.4,1317.3,4000,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,55.5,277.7,200,2,0,0,HIGH
+diphenhydramine,Benadryl,99.8,103.3,300,1,0,1,LOW
+metformin,Glycomet / Glucophage,76.2,962.0,2550,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,41.1,2660.0,4000,1,0,0,LOW
+metformin,Glycomet / Glucophage,83.6,2990.6,2550,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,52.3,5321.4,4000,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,82.2,6.3,10,2,0,0,LOW
+tramadol,Ultracet / Tramazac,81.7,899.1,400,1,0,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,52.9,3466.4,4000,3,0,0,HIGH
+aspirin,Ecosprin / Disprin,101.3,3286.0,4000,1,1,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,68.3,3333.9,4000,1,1,0,MEDIUM
+diphenhydramine,Benadryl,99.5,128.8,300,3,0,0,LOW
+cetirizine,Cetzine / Okacet,46.5,19.3,10,1,0,1,HIGH
+tramadol,Ultracet / Tramazac,89.4,203.2,400,1,0,0,LOW
+diphenhydramine,Benadryl,50.4,558.6,300,1,0,0,HIGH
+metformin,Glycomet / Glucophage,47.7,5075.9,2550,1,0,0,HIGH
+metformin,Glycomet / Glucophage,67.9,3032.3,2550,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,41.4,154.2,150,1,1,0,HIGH
+tramadol,Ultracet / Tramazac,77.5,299.4,400,1,0,0,LOW
+metformin,Glycomet / Glucophage,64.0,2265.4,2550,1,1,0,MEDIUM
+ibuprofen,Brufen / Combiflam,69.9,1258.0,2400,1,0,0,LOW
+diclofenac,Voveran / Dynapar,91.0,331.7,150,1,0,0,HIGH
+metformin,Glycomet / Glucophage,66.2,3686.0,2550,3,0,0,HIGH
+metformin,Glycomet / Glucophage,44.8,2896.2,2550,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,46.8,87.3,150,1,1,0,LOW
+diclofenac,Voveran / Dynapar,40.2,136.4,150,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,101.0,6041.2,4000,2,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,69.9,3652.2,4000,3,0,0,HIGH
+tramadol,Ultracet / Tramazac,79.7,313.0,400,1,0,0,LOW
+tramadol,Ultracet / Tramazac,51.9,265.3,400,3,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,100.1,290.8,400,2,1,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,45.9,4960.6,4000,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,60.5,2763.7,2400,1,1,0,HIGH
+alprazolam,Alprax / Restyl,43.5,2.4,4,2,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,102.2,1615.4,4000,2,0,0,LOW
+aspirin,Ecosprin / Disprin,76.5,1785.3,4000,2,0,0,LOW
+diphenhydramine,Benadryl,78.6,178.2,300,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,66.9,5193.7,2400,3,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,92.3,457.6,200,2,0,0,HIGH
+cetirizine,Cetzine / Okacet,43.0,4.6,10,2,0,0,LOW
+aceclofenac,Zerodol / Hifenac,103.1,351.8,200,2,1,0,HIGH
+cetirizine,Cetzine / Okacet,96.6,10.7,10,3,0,0,HIGH
+alprazolam,Alprax / Restyl,52.6,5.0,4,3,0,0,HIGH
+diclofenac,Voveran / Dynapar,60.7,325.4,150,3,0,0,HIGH
+diclofenac,Voveran / Dynapar,75.1,132.1,150,2,0,0,MEDIUM
+alprazolam,Alprax / Restyl,80.3,1.8,4,1,0,1,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,75.2,4634.4,4000,2,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,83.3,2440.2,4000,3,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,101.2,497.9,400,2,0,0,HIGH
+diphenhydramine,Benadryl,43.5,386.1,300,2,1,1,HIGH
+aspirin,Ecosprin / Disprin,85.4,1199.6,4000,2,0,0,LOW
+cetirizine,Cetzine / Okacet,91.0,7.9,10,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,45.1,1266.4,4000,3,0,0,LOW
+metformin,Glycomet / Glucophage,56.9,2807.2,2550,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,89.7,4292.7,2400,1,0,0,HIGH
+metformin,Glycomet / Glucophage,83.8,1622.7,2550,1,1,0,MEDIUM
+aspirin,Ecosprin / Disprin,102.2,2492.9,4000,1,1,0,MEDIUM
+ibuprofen,Brufen / Combiflam,40.2,2941.7,2400,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,44.2,2302.6,4000,3,0,0,MEDIUM
+metformin,Glycomet / Glucophage,80.1,904.1,2550,3,0,0,LOW
+cetirizine,Cetzine / Okacet,49.5,8.9,10,1,0,0,LOW
+diphenhydramine,Benadryl,77.1,244.7,300,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,90.6,7324.3,4000,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,83.0,194.5,200,2,0,0,MEDIUM
+diphenhydramine,Benadryl,71.9,357.2,300,1,0,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,44.7,4032.0,4000,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,56.6,805.6,400,2,0,0,HIGH
+aspirin,Ecosprin / Disprin,61.5,8630.8,4000,1,1,0,HIGH
+diphenhydramine,Benadryl,94.5,595.9,300,1,0,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,49.8,3166.8,4000,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,58.3,4934.0,4000,1,1,0,HIGH
+metformin,Glycomet / Glucophage,76.2,2140.0,2550,1,0,0,LOW
+metformin,Glycomet / Glucophage,90.1,1114.4,2550,1,1,0,LOW
+diclofenac,Voveran / Dynapar,91.8,252.3,150,1,0,0,HIGH
+alprazolam,Alprax / Restyl,97.8,2.7,4,1,0,1,MEDIUM
+tramadol,Ultracet / Tramazac,40.4,580.7,400,2,0,1,HIGH
+cetirizine,Cetzine / Okacet,98.9,9.1,10,2,0,0,MEDIUM
+diphenhydramine,Benadryl,46.9,309.1,300,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,77.0,14.5,10,1,0,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,88.8,7223.1,4000,2,0,0,HIGH
+tramadol,Ultracet / Tramazac,103.6,368.1,400,2,1,1,HIGH
+aspirin,Ecosprin / Disprin,96.3,5669.7,4000,2,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,51.5,1513.0,4000,1,1,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,56.4,1665.8,4000,2,1,0,MEDIUM
+tramadol,Ultracet / Tramazac,88.6,940.2,400,2,0,1,HIGH
+diclofenac,Voveran / Dynapar,87.8,103.6,150,1,0,0,LOW
+diclofenac,Voveran / Dynapar,54.2,49.3,150,2,0,0,LOW
+cetirizine,Cetzine / Okacet,86.7,2.7,10,1,1,0,LOW
+diphenhydramine,Benadryl,52.8,495.8,300,1,1,0,HIGH
+cetirizine,Cetzine / Okacet,65.9,6.0,10,2,0,0,LOW
+ibuprofen,Brufen / Combiflam,67.0,2705.9,2400,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,95.9,1381.9,4000,3,0,0,LOW
+aceclofenac,Zerodol / Hifenac,94.7,236.1,200,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,92.1,4356.0,2400,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,103.0,5.0,10,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,77.1,3189.4,2400,1,1,0,HIGH
+aspirin,Ecosprin / Disprin,59.5,1086.8,4000,2,0,0,LOW
+aceclofenac,Zerodol / Hifenac,86.6,320.9,200,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,95.0,72.2,150,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,91.1,420.5,200,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,46.6,83.8,150,1,0,0,LOW
+metformin,Glycomet / Glucophage,101.8,1582.6,2550,2,0,0,LOW
+ibuprofen,Brufen / Combiflam,82.8,3627.6,2400,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,86.8,124.1,150,2,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,74.6,3.8,10,2,0,1,LOW
+cetirizine,Cetzine / Okacet,95.1,16.9,10,1,1,0,HIGH
+diphenhydramine,Benadryl,99.5,289.4,300,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,86.9,3262.6,4000,1,0,0,LOW
+cetirizine,Cetzine / Okacet,76.7,17.0,10,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,68.0,2182.4,2400,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,77.2,4901.5,4000,1,1,0,HIGH
+diclofenac,Voveran / Dynapar,89.4,349.7,150,1,0,0,HIGH
+alprazolam,Alprax / Restyl,51.8,3.8,4,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,57.3,3806.3,2400,3,0,0,HIGH
+metformin,Glycomet / Glucophage,52.7,1850.2,2550,1,0,0,LOW
+aspirin,Ecosprin / Disprin,53.9,6921.7,4000,2,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,41.9,7300.3,4000,2,1,0,HIGH
+diclofenac,Voveran / Dynapar,100.6,265.4,150,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,93.0,14.6,10,2,0,0,HIGH
+alprazolam,Alprax / Restyl,43.2,5.8,4,3,0,0,HIGH
+diphenhydramine,Benadryl,91.8,354.0,300,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,66.4,3.7,10,2,0,0,LOW
+cetirizine,Cetzine / Okacet,93.0,12.2,10,1,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,41.6,1364.8,4000,1,0,0,LOW
+alprazolam,Alprax / Restyl,83.1,3.6,4,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,89.6,113.5,200,3,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,64.6,227.3,200,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,81.9,1518.2,2550,1,0,0,LOW
+metformin,Glycomet / Glucophage,62.9,2004.2,2550,1,0,0,LOW
+alprazolam,Alprax / Restyl,54.7,2.5,4,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,90.8,349.3,200,1,0,0,HIGH
+diphenhydramine,Benadryl,46.0,83.8,300,1,0,0,LOW
+tramadol,Ultracet / Tramazac,92.5,299.1,400,1,0,1,MEDIUM
+tramadol,Ultracet / Tramazac,54.4,331.1,400,2,1,0,HIGH
+diphenhydramine,Benadryl,100.0,320.5,300,1,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,49.4,125.7,150,1,0,0,LOW
+tramadol,Ultracet / Tramazac,41.1,125.5,400,1,1,0,LOW
+metformin,Glycomet / Glucophage,50.0,1885.5,2550,1,1,0,MEDIUM
+diphenhydramine,Benadryl,43.7,361.9,300,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,94.2,126.3,200,1,0,0,LOW
+tramadol,Ultracet / Tramazac,43.6,195.2,400,1,0,1,LOW
+tramadol,Ultracet / Tramazac,101.7,285.3,400,2,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,66.1,42.7,150,1,0,0,LOW
+cetirizine,Cetzine / Okacet,65.1,9.7,10,1,0,0,MEDIUM
+ibuprofen,Brufen / Combiflam,63.9,3221.0,2400,2,0,0,HIGH
+cetirizine,Cetzine / Okacet,67.8,13.6,10,1,1,0,HIGH
+alprazolam,Alprax / Restyl,75.6,1.9,4,2,0,1,MEDIUM
+diclofenac,Voveran / Dynapar,83.3,43.9,150,2,0,0,LOW
+aspirin,Ecosprin / Disprin,44.8,8307.0,4000,1,0,0,HIGH
+alprazolam,Alprax / Restyl,66.4,2.4,4,1,1,1,MEDIUM
+metformin,Glycomet / Glucophage,104.0,921.1,2550,1,0,0,LOW
+metformin,Glycomet / Glucophage,102.6,2665.5,2550,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,101.1,242.2,200,1,0,0,MEDIUM
+diphenhydramine,Benadryl,61.4,607.9,300,2,0,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,50.3,3989.1,4000,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,76.6,7228.5,4000,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,70.2,429.0,400,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,97.5,4713.3,4000,1,1,0,HIGH
+aspirin,Ecosprin / Disprin,95.8,6649.7,4000,1,0,0,HIGH
+metformin,Glycomet / Glucophage,88.0,2754.9,2550,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,82.3,847.7,2550,1,0,0,LOW
+alprazolam,Alprax / Restyl,86.7,1.4,4,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,104.2,460.9,200,2,1,0,HIGH
+cetirizine,Cetzine / Okacet,79.8,4.6,10,1,0,1,LOW
+aspirin,Ecosprin / Disprin,88.4,3841.5,4000,2,0,0,MEDIUM
+metformin,Glycomet / Glucophage,78.3,2434.1,2550,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,77.4,255.9,200,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,49.5,260.8,150,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,104.2,427.7,200,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,56.2,5470.6,2400,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,47.5,244.9,150,1,0,0,HIGH
+diphenhydramine,Benadryl,64.1,160.1,300,1,0,1,LOW
+metformin,Glycomet / Glucophage,68.1,3644.3,2550,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,49.2,2769.5,4000,1,1,0,MEDIUM
+cetirizine,Cetzine / Okacet,95.8,7.7,10,1,0,0,LOW
+alprazolam,Alprax / Restyl,102.6,8.7,4,2,1,1,HIGH
+cetirizine,Cetzine / Okacet,75.9,3.6,10,1,0,0,LOW
+cetirizine,Cetzine / Okacet,43.1,12.1,10,1,0,1,HIGH
+aceclofenac,Zerodol / Hifenac,52.7,344.7,200,1,0,0,HIGH
+alprazolam,Alprax / Restyl,86.4,8.1,4,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,75.9,6470.9,4000,2,0,0,HIGH
+aspirin,Ecosprin / Disprin,64.8,9080.7,4000,1,0,0,HIGH
+alprazolam,Alprax / Restyl,68.5,1.7,4,1,1,1,MEDIUM
+aceclofenac,Zerodol / Hifenac,74.9,145.0,200,2,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,67.4,1812.0,4000,1,0,0,LOW
+diclofenac,Voveran / Dynapar,80.5,137.0,150,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,97.1,189.1,200,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,83.6,1216.0,2400,1,0,0,LOW
+alprazolam,Alprax / Restyl,79.6,6.2,4,1,0,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,45.1,8390.3,4000,2,1,0,HIGH
+diclofenac,Voveran / Dynapar,55.3,57.0,150,1,0,0,LOW
+alprazolam,Alprax / Restyl,44.4,3.3,4,1,0,0,LOW
+diclofenac,Voveran / Dynapar,59.0,328.2,150,1,1,0,HIGH
+tramadol,Ultracet / Tramazac,70.1,922.3,400,2,0,0,HIGH
+diphenhydramine,Benadryl,46.9,328.3,300,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,96.7,205.8,400,1,1,1,MEDIUM
+diclofenac,Voveran / Dynapar,60.6,184.9,150,1,1,0,HIGH
+aspirin,Ecosprin / Disprin,86.3,3195.7,4000,1,0,0,LOW
+alprazolam,Alprax / Restyl,77.3,3.3,4,1,0,0,LOW
+tramadol,Ultracet / Tramazac,42.7,756.1,400,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,69.5,671.3,2400,2,1,0,LOW
+metformin,Glycomet / Glucophage,49.8,5007.3,2550,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,72.1,2197.0,2400,2,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,69.5,139.3,400,1,0,0,LOW
+aspirin,Ecosprin / Disprin,78.4,2550.5,4000,2,0,0,LOW
+tramadol,Ultracet / Tramazac,93.1,148.6,400,1,1,0,LOW
+metformin,Glycomet / Glucophage,77.7,1143.3,2550,1,0,0,LOW
+diphenhydramine,Benadryl,89.8,266.4,300,1,0,0,LOW
+metformin,Glycomet / Glucophage,85.6,915.4,2550,3,0,0,LOW
+cetirizine,Cetzine / Okacet,66.9,10.4,10,2,0,1,HIGH
+diclofenac,Voveran / Dynapar,41.1,44.7,150,2,0,0,LOW
+cetirizine,Cetzine / Okacet,77.2,8.1,10,1,1,0,MEDIUM
+diphenhydramine,Benadryl,54.2,637.0,300,1,0,1,HIGH
+diclofenac,Voveran / Dynapar,82.0,53.0,150,1,0,0,LOW
+cetirizine,Cetzine / Okacet,83.1,8.7,10,1,0,1,MEDIUM
+tramadol,Ultracet / Tramazac,89.4,109.7,400,2,0,0,LOW
+ibuprofen,Brufen / Combiflam,51.5,818.6,2400,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,86.2,4510.9,2400,1,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,46.8,6235.4,4000,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,88.8,4491.0,4000,1,1,0,HIGH
+alprazolam,Alprax / Restyl,68.7,3.8,4,2,1,0,HIGH
+aspirin,Ecosprin / Disprin,101.5,8438.8,4000,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,82.8,1268.3,4000,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,59.9,7829.5,4000,1,1,0,HIGH
+aspirin,Ecosprin / Disprin,87.6,7631.7,4000,2,0,0,HIGH
+metformin,Glycomet / Glucophage,69.0,4984.6,2550,1,0,0,HIGH
+ibuprofen,Brufen / Combiflam,82.4,1339.7,2400,1,1,0,LOW
+diphenhydramine,Benadryl,66.6,207.8,300,1,1,0,MEDIUM
+tramadol,Ultracet / Tramazac,61.9,373.4,400,2,0,1,HIGH
+aceclofenac,Zerodol / Hifenac,97.6,214.9,200,1,0,0,MEDIUM
+diphenhydramine,Benadryl,94.8,571.1,300,1,0,0,HIGH
+diphenhydramine,Benadryl,50.7,157.3,300,1,0,0,LOW
+tramadol,Ultracet / Tramazac,79.6,192.5,400,2,0,0,LOW
+tramadol,Ultracet / Tramazac,61.9,442.5,400,1,0,1,HIGH
+tramadol,Ultracet / Tramazac,59.8,286.5,400,2,1,1,HIGH
+aceclofenac,Zerodol / Hifenac,86.6,445.6,200,3,0,0,HIGH
+diclofenac,Voveran / Dynapar,70.0,179.1,150,2,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,66.4,3149.6,4000,1,0,0,LOW
+cetirizine,Cetzine / Okacet,93.7,23.3,10,1,0,1,HIGH
+ibuprofen,Brufen / Combiflam,80.4,2480.1,2400,3,0,0,HIGH
+cetirizine,Cetzine / Okacet,103.0,19.9,10,2,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,104.4,3675.1,4000,2,1,0,HIGH
+tramadol,Ultracet / Tramazac,65.0,141.0,400,1,0,1,LOW
+tramadol,Ultracet / Tramazac,78.6,652.7,400,1,0,0,HIGH
+alprazolam,Alprax / Restyl,88.0,4.3,4,1,0,0,MEDIUM
+diphenhydramine,Benadryl,67.5,639.4,300,2,0,0,HIGH
+tramadol,Ultracet / Tramazac,90.8,731.1,400,1,0,0,HIGH
+diphenhydramine,Benadryl,57.9,586.0,300,2,0,0,HIGH
+aspirin,Ecosprin / Disprin,94.5,5980.5,4000,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,104.8,2610.9,2400,1,1,0,HIGH
+diclofenac,Voveran / Dynapar,83.1,83.8,150,1,1,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,50.7,4155.5,4000,1,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,94.6,6192.1,4000,1,0,0,HIGH
+tramadol,Ultracet / Tramazac,97.0,237.6,400,1,0,0,LOW
+tramadol,Ultracet / Tramazac,55.4,884.0,400,3,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,40.9,161.1,200,1,0,0,LOW
+cetirizine,Cetzine / Okacet,86.8,19.4,10,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,65.2,9.6,10,3,0,0,HIGH
+aspirin,Ecosprin / Disprin,68.1,7228.1,4000,3,0,0,HIGH
+tramadol,Ultracet / Tramazac,70.7,199.5,400,2,0,1,MEDIUM
+ibuprofen,Brufen / Combiflam,43.1,2340.7,2400,1,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,65.6,3975.0,4000,2,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,101.1,4668.3,4000,3,0,0,HIGH
+diphenhydramine,Benadryl,96.7,99.6,300,3,0,0,LOW
+cetirizine,Cetzine / Okacet,55.3,8.1,10,1,0,0,LOW
+aspirin,Ecosprin / Disprin,75.2,7763.6,4000,1,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,74.7,87.5,200,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,46.6,134.2,200,2,0,0,LOW
+diclofenac,Voveran / Dynapar,101.5,133.0,150,1,1,0,MEDIUM
+diclofenac,Voveran / Dynapar,81.2,321.1,150,2,0,0,HIGH
+metformin,Glycomet / Glucophage,62.5,1128.6,2550,1,0,0,LOW
+diclofenac,Voveran / Dynapar,84.3,170.7,150,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,63.9,1.2,4,1,0,1,LOW
+metformin,Glycomet / Glucophage,46.0,2498.6,2550,2,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,59.3,171.8,150,1,1,0,HIGH
+alprazolam,Alprax / Restyl,47.7,4.5,4,1,0,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,42.4,77.8,200,1,0,0,LOW
+ibuprofen,Brufen / Combiflam,96.8,5282.6,2400,3,1,0,HIGH
+diphenhydramine,Benadryl,100.9,682.3,300,1,1,0,HIGH
+alprazolam,Alprax / Restyl,52.8,5.9,4,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,66.6,2996.2,4000,1,1,0,MEDIUM
+tramadol,Ultracet / Tramazac,43.3,666.4,400,1,0,0,HIGH
+alprazolam,Alprax / Restyl,45.7,9.3,4,2,0,1,HIGH
+aspirin,Ecosprin / Disprin,54.6,3653.0,4000,2,0,0,MEDIUM
+diphenhydramine,Benadryl,57.0,578.9,300,2,0,1,HIGH
+tramadol,Ultracet / Tramazac,78.7,181.7,400,2,0,1,MEDIUM
+ibuprofen,Brufen / Combiflam,85.8,2447.4,2400,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,87.8,7863.8,4000,2,0,0,HIGH
+cetirizine,Cetzine / Okacet,68.5,12.0,10,1,0,1,HIGH
+tramadol,Ultracet / Tramazac,48.2,224.4,400,1,0,0,LOW
+tramadol,Ultracet / Tramazac,79.6,315.3,400,1,0,0,LOW
+alprazolam,Alprax / Restyl,98.4,8.5,4,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,91.3,1744.5,2400,1,0,0,LOW
+tramadol,Ultracet / Tramazac,46.8,517.5,400,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,90.4,5721.3,2400,1,1,0,HIGH
+cetirizine,Cetzine / Okacet,77.5,21.7,10,3,1,0,HIGH
+diclofenac,Voveran / Dynapar,94.2,77.6,150,1,0,0,LOW
+diphenhydramine,Benadryl,78.0,408.6,300,1,0,0,HIGH
+alprazolam,Alprax / Restyl,102.5,1.0,4,2,0,0,LOW
+ibuprofen,Brufen / Combiflam,77.4,3704.2,2400,1,0,0,HIGH
+alprazolam,Alprax / Restyl,60.0,5.6,4,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,93.7,7.3,10,1,0,1,MEDIUM
+aceclofenac,Zerodol / Hifenac,86.5,330.3,200,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,64.6,270.0,200,1,0,0,HIGH
+diphenhydramine,Benadryl,76.9,589.6,300,1,0,1,HIGH
+diphenhydramine,Benadryl,45.9,188.9,300,2,1,0,MEDIUM
+aceclofenac,Zerodol / Hifenac,78.0,118.2,200,1,0,0,LOW
+diphenhydramine,Benadryl,102.2,185.4,300,1,0,1,LOW
+diclofenac,Voveran / Dynapar,75.4,75.5,150,1,0,0,LOW
+diclofenac,Voveran / Dynapar,73.9,200.7,150,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,80.5,1603.1,2400,1,1,0,MEDIUM
+aspirin,Ecosprin / Disprin,66.6,1637.4,4000,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,48.8,3452.9,4000,1,0,0,LOW
+tramadol,Ultracet / Tramazac,96.7,163.2,400,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,100.2,216.9,200,1,0,0,MEDIUM
+metformin,Glycomet / Glucophage,80.7,3717.9,2550,1,1,0,HIGH
+metformin,Glycomet / Glucophage,73.1,3059.4,2550,1,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,74.9,9.1,10,1,0,0,LOW
+diphenhydramine,Benadryl,92.4,373.3,300,2,1,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,53.2,3273.1,4000,1,0,0,LOW
+alprazolam,Alprax / Restyl,68.8,2.8,4,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,93.9,7799.0,4000,3,1,0,HIGH
+cetirizine,Cetzine / Okacet,52.5,7.5,10,1,0,1,MEDIUM
+diclofenac,Voveran / Dynapar,103.0,120.6,150,2,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,69.3,3.3,10,1,0,0,LOW
+aspirin,Ecosprin / Disprin,46.5,1516.2,4000,2,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,80.4,2715.0,4000,1,0,0,LOW
+alprazolam,Alprax / Restyl,41.8,4.3,4,3,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,51.9,94.8,200,1,0,0,LOW
+aceclofenac,Zerodol / Hifenac,51.2,62.0,200,1,0,0,LOW
+diphenhydramine,Benadryl,46.4,382.1,300,1,0,1,HIGH
+diclofenac,Voveran / Dynapar,90.6,148.6,150,2,0,0,MEDIUM
+diclofenac,Voveran / Dynapar,44.6,69.9,150,1,0,0,LOW
+metformin,Glycomet / Glucophage,60.3,3610.0,2550,3,0,0,HIGH
+alprazolam,Alprax / Restyl,54.1,8.6,4,1,0,1,HIGH
+tramadol,Ultracet / Tramazac,92.8,235.9,400,2,0,1,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,92.3,4797.4,4000,2,1,0,HIGH
+alprazolam,Alprax / Restyl,47.2,4.7,4,2,0,1,HIGH
+diphenhydramine,Benadryl,43.5,354.5,300,2,1,1,HIGH
+cetirizine,Cetzine / Okacet,49.4,6.4,10,3,0,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,77.9,4724.3,4000,2,0,0,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,53.5,1438.3,4000,1,0,0,LOW
+diphenhydramine,Benadryl,45.1,158.8,300,3,0,1,MEDIUM
+cetirizine,Cetzine / Okacet,93.8,4.7,10,1,0,0,LOW
+cetirizine,Cetzine / Okacet,102.1,12.2,10,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,87.6,6204.2,4000,1,1,0,HIGH
+tramadol,Ultracet / Tramazac,83.8,130.5,400,1,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,73.2,1553.7,4000,3,0,0,LOW
+paracetamol,Dolo-650 / Crocin / Calpol,71.9,4324.9,4000,1,0,0,MEDIUM
+tramadol,Ultracet / Tramazac,100.7,595.9,400,3,0,0,HIGH
+cetirizine,Cetzine / Okacet,103.7,9.6,10,3,0,1,HIGH
+aceclofenac,Zerodol / Hifenac,77.3,113.3,200,2,0,0,LOW
+ibuprofen,Brufen / Combiflam,104.9,4901.8,2400,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,40.1,3.7,10,1,0,0,LOW
+diphenhydramine,Benadryl,69.5,379.1,300,1,1,0,HIGH
+ibuprofen,Brufen / Combiflam,56.4,1184.9,2400,1,1,0,LOW
+diclofenac,Voveran / Dynapar,93.3,348.7,150,2,0,0,HIGH
+metformin,Glycomet / Glucophage,87.2,4341.5,2550,2,0,0,HIGH
+tramadol,Ultracet / Tramazac,104.3,899.2,400,1,1,1,HIGH
+paracetamol,Dolo-650 / Crocin / Calpol,43.3,9474.3,4000,1,0,0,HIGH
+diphenhydramine,Benadryl,47.7,92.4,300,3,0,1,MEDIUM
+ibuprofen,Brufen / Combiflam,83.0,3733.0,2400,1,0,0,HIGH
+aspirin,Ecosprin / Disprin,49.8,8710.4,4000,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,89.6,10.2,10,3,0,1,HIGH
+metformin,Glycomet / Glucophage,97.9,4496.8,2550,1,0,0,HIGH
+diclofenac,Voveran / Dynapar,57.4,212.8,150,3,0,0,HIGH
+diclofenac,Voveran / Dynapar,99.8,159.0,150,3,0,0,HIGH
+diphenhydramine,Benadryl,49.1,316.6,300,2,1,0,HIGH
+cetirizine,Cetzine / Okacet,81.4,3.7,10,1,0,1,LOW
+ibuprofen,Brufen / Combiflam,50.4,5624.3,2400,2,0,0,HIGH
+ibuprofen,Brufen / Combiflam,84.6,2652.1,2400,1,0,0,MEDIUM
+diphenhydramine,Benadryl,47.4,80.7,300,1,0,1,LOW
+diclofenac,Voveran / Dynapar,76.5,194.1,150,2,1,0,HIGH
+aceclofenac,Zerodol / Hifenac,103.9,229.3,200,1,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,82.6,4270.5,4000,2,0,0,MEDIUM
+cetirizine,Cetzine / Okacet,54.6,12.1,10,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,82.6,3145.2,4000,2,0,0,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,47.0,6708.7,4000,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,102.7,237.9,200,1,0,0,MEDIUM
+alprazolam,Alprax / Restyl,104.9,2.3,4,2,0,0,LOW
+diclofenac,Voveran / Dynapar,65.6,333.9,150,2,1,0,HIGH
+diphenhydramine,Benadryl,101.9,404.2,300,2,1,0,HIGH
+tramadol,Ultracet / Tramazac,68.7,386.1,400,1,0,1,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,81.5,1867.9,4000,2,0,0,LOW
+metformin,Glycomet / Glucophage,71.4,2337.8,2550,2,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,87.2,3108.9,4000,1,0,0,LOW
+diphenhydramine,Benadryl,94.8,345.9,300,1,0,0,MEDIUM
+aspirin,Ecosprin / Disprin,92.1,5604.2,4000,2,0,0,HIGH
+aceclofenac,Zerodol / Hifenac,75.5,308.8,200,1,0,0,HIGH
+cetirizine,Cetzine / Okacet,84.0,7.2,10,2,0,1,MEDIUM
+diphenhydramine,Benadryl,74.9,253.8,300,1,0,1,MEDIUM
+paracetamol,Dolo-650 / Crocin / Calpol,51.8,6458.2,4000,2,0,0,HIGH
+diclofenac,Voveran / Dynapar,56.1,197.7,150,2,0,0,HIGH

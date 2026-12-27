@@ -1,0 +1,13 @@
+{
+  "logreg": {
+    "recall": 0.9914,
+    "f1": 0.9957,
+    "roc_auc": 0.9999
+  },
+  "rf": {
+    "recall": 0.9914,
+    "f1": 0.9914,
+    "roc_auc": 0.9997
+  },
+  "selected": "logreg"
+}

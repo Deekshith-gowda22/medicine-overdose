@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 .env
 data/dose_logs.json
+
+data/raw_kaggle/

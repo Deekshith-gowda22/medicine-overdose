@@ -106,6 +106,12 @@ def predict(req: PredictRequest) -> PredictResponse:
             ),
         )
 
+    ocr_conf = getattr(req, "ocr_confidence", None)
+    ocr_override = bool(getattr(req, "user_verified_override", False))
+    requires_confirmation = bool(
+        ocr_conf is not None and ocr_conf < 0.75 and not ocr_override
+    )
+
     return PredictResponse(
         alert_id=alert_id,
         risk_score=round(risk_score, 4),
@@ -113,6 +119,7 @@ def predict(req: PredictRequest) -> PredictResponse:
         rule_override=rule_override,
         status=status,
         ack_token=ack_token,
+        requires_confirmation=requires_confirmation,
     )
 
 

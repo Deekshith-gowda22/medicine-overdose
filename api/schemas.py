@@ -21,6 +21,7 @@ class PredictResponse(BaseModel):
     rule_override: bool
     status: str
     ack_token: str
+    requires_confirmation: bool = False
 
 
 class AckRequest(BaseModel):

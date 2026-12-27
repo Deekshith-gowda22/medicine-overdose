@@ -13,8 +13,9 @@ from notifier.mobile_alert import send_mobile_alert
 load_dotenv()
 from datetime import datetime
 from pydantic import BaseModel
+from api.step2_models import MedicineClinicalMeta
 
-class DoseEntry(BaseModel):
+class DoseEntry(MedicineClinicalMeta):
     brand_name: str
     compositions: list[str] = []
     strength_mg: float
@@ -46,21 +47,31 @@ def startup() -> None:
 
 @app.post("/predict", response_model=PredictResponse)
 def predict(req: PredictRequest) -> PredictResponse:
+    effective_weight_kg = (
+        req.patient_weight_kg if req.patient_weight_kg is not None else req.weight_kg
+    )
+    effective_organ_impairment = (
+        bool(req.organ_impairment) or req.hepatic_flag or req.renal_flag
+    )
     ratio = req.daily_dose_mg / req.ref_daily_max_mg
-    mg_per_kg = req.daily_dose_mg / req.weight_kg
+    mg_per_kg = req.daily_dose_mg / effective_weight_kg
 
     row = pd.DataFrame([{
         "ingredient": req.ingredient.lower(),
-        "weight_kg": req.weight_kg,
+        "weight_kg": effective_weight_kg,
         "dose_to_max_ratio": ratio,
         "mg_per_kg_24h": mg_per_kg,
         "duplicate_count": req.duplicate_count,
-        "organ_impairment": req.organ_impairment,
+        "organ_impairment": int(effective_organ_impairment),
         "sedative_overlap": req.sedative_overlap,
     }])
 
     ml_score = float(model.predict_proba(row)[0, 1]) if model is not None else min(ratio / 2.0, 1.0)
     rule_override = ratio >= 1.5 or (req.organ_impairment == 1 and ratio >= 1.0)
+    if effective_organ_impairment and ratio >= 0.75:
+        rule_override = True
+    if req.ingestion_pattern == "STAGGERED" and ratio >= 0.90:
+        rule_override = True
     risk_score = max(ml_score, 0.95) if rule_override else ml_score
 
     if risk_score >= 0.75:
@@ -190,3 +201,16 @@ def lookup_medicine(brand_name: str):
         return {"found": False, "brand_name": brand_name, "compositions": []}
     return {"found": True, **item}
 
+
+from pathlib import Path
+from fastapi.responses import FileResponse
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+@app.get("/manifest.json", include_in_schema=False)
+def pwa_manifest():
+    return FileResponse(BASE_DIR / "ui" / "manifest.json", media_type="application/manifest+json")
+
+@app.get("/sw.js", include_in_schema=False)
+def pwa_service_worker():
+    return FileResponse(BASE_DIR / "ui" / "sw.js", media_type="application/javascript")

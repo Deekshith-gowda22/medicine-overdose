@@ -1,7 +1,8 @@
 from pydantic import BaseModel, Field
+from api.step2_models import PatientContextMeta
 
 
-class PredictRequest(BaseModel):
+class PredictRequest(PatientContextMeta, BaseModel):
     recipient_email: str
     mobile_target: str
     ingredient: str = Field(..., examples=["acetaminophen"])
